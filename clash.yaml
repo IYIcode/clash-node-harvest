@@ -1,13 +1,22 @@
 # 免费优选节点
-# 生成时间: 2026-11-21 05:33:37 UTC
-# 存活节点: 1 / 存活率见日志
+# 生成时间: 2026-11-30 08:30:21 UTC
+# 存活节点: 2 / 存活率见日志
 proxies:
-- name: 意大利 SS 202.50.253.72 296ms
-  type: ss
-  server: '202.50.253.72'
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
+- name: 其他 HYSTERIA2 e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com 39ms
+  type: hysteria2
+  server: e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com
+  port: 443
+  password: 40639730-e027-11ea-87ad-f23c913c8d2b
+  sni: e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com
+  skip-cert-verify: true
+  udp: true
+- name: 其他 TROJAN v2jp.k1.ssnss.live 87ms
+  type: trojan
+  server: v2jp.k1.ssnss.live
+  port: 44184
+  password: d050aca3-9df2-4461-90ec-92373c1d7636
+  sni: v2jp.k1.ssnss.live
+  network: tcp
   udp: true
 proxy-groups:
 - name: 🚀 自动选择
@@ -18,17 +27,20 @@ proxy-groups:
   lazy: false
   max-failed-times: 3
   proxies:
-  - 意大利 SS 202.50.253.72 296ms
-- name: 📍 意大利
+  - 其他 HYSTERIA2 e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com 39ms
+  - 其他 TROJAN v2jp.k1.ssnss.live 87ms
+- name: 📍 其他
   type: select
   proxies:
   - 🚀 自动选择
-  - 意大利 SS 202.50.253.72 296ms
+  - 其他 HYSTERIA2 e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com 39ms
+  - 其他 TROJAN v2jp.k1.ssnss.live 87ms
 - name: 🎯 全节点
   type: select
   proxies:
   - 🚀 自动选择
-  - 意大利 SS 202.50.253.72 296ms
+  - 其他 HYSTERIA2 e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com 39ms
+  - 其他 TROJAN v2jp.k1.ssnss.live 87ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:

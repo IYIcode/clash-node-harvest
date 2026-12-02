@@ -1,20 +1,20 @@
 # 免费优选节点
-# 生成时间: 2026-12-02 02:03:35 UTC
+# 生成时间: 2026-12-02 13:41:04 UTC
 # 存活节点: 1 / 存活率见日志
 proxies:
-- name: 其他 VLESS 72.56.38.83 319ms
+- name: 其他 VLESS 103.238.227.211 378ms
   type: vless
-  server: '72.56.38.83'
-  port: 443
-  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
+  server: '103.238.227.211'
+  port: 21002
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
   udp: true
   tls: true
-  servername: absolute-disaster.org
+  servername: www.cloudflare.com
   network: tcp
   reality-opts:
-    public-key: ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: f0e6a8bb98db3efd
   client-fingerprint: chrome
-  flow: xtls-rprx-vision
   skip-cert-verify: false
 proxy-groups:
 - name: 🚀 自动选择
@@ -25,17 +25,17 @@ proxy-groups:
   lazy: false
   max-failed-times: 3
   proxies:
-  - 其他 VLESS 72.56.38.83 319ms
+  - 其他 VLESS 103.238.227.211 378ms
 - name: 📍 其他
   type: select
   proxies:
   - 🚀 自动选择
-  - 其他 VLESS 72.56.38.83 319ms
+  - 其他 VLESS 103.238.227.211 378ms
 - name: 🎯 全节点
   type: select
   proxies:
   - 🚀 自动选择
-  - 其他 VLESS 72.56.38.83 319ms
+  - 其他 VLESS 103.238.227.211 378ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:

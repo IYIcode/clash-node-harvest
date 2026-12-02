@@ -1,8 +1,22 @@
 # 免费优选节点
-# 生成时间: 2026-12-02 13:41:04 UTC
-# 存活节点: 1 / 存活率见日志
+# 生成时间: 2026-12-02 17:40:00 UTC
+# 存活节点: 2 / 存活率见日志
 proxies:
-- name: 其他 VLESS 103.238.227.211 378ms
+- name: 德国 VLESS 140.225.208.140 218ms
+  type: vless
+  server: '140.225.208.140'
+  port: 2083
+  uuid: e3c3b722-1264-4cdc-a97c-b0a1bb73cd67
+  tls: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    headers:
+      Host: speedtestmark.com
+    path: /vless-ws
+  client-fingerprint: chrome
+  udp: true
+- name: 其他 VLESS 103.238.227.211 372ms
   type: vless
   server: '103.238.227.211'
   port: 21002
@@ -25,17 +39,24 @@ proxy-groups:
   lazy: false
   max-failed-times: 3
   proxies:
-  - 其他 VLESS 103.238.227.211 378ms
+  - 德国 VLESS 140.225.208.140 218ms
+  - 其他 VLESS 103.238.227.211 372ms
 - name: 📍 其他
   type: select
   proxies:
   - 🚀 自动选择
-  - 其他 VLESS 103.238.227.211 378ms
+  - 其他 VLESS 103.238.227.211 372ms
+- name: 📍 德国
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 德国 VLESS 140.225.208.140 218ms
 - name: 🎯 全节点
   type: select
   proxies:
   - 🚀 自动选择
-  - 其他 VLESS 103.238.227.211 378ms
+  - 德国 VLESS 140.225.208.140 218ms
+  - 其他 VLESS 103.238.227.211 372ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:

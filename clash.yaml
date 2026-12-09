@@ -1,33 +1,19 @@
 # 免费优选节点
-# 生成时间: 2026-12-02 17:40:00 UTC
-# 存活节点: 2 / 存活率见日志
+# 生成时间: 2026-12-09 00:59:41 UTC
+# 存活节点: 1 / 存活率见日志
 proxies:
-- name: 德国 VLESS 140.225.208.140 218ms
+- name: 其他 VLESS 103.106.229.177 105ms
   type: vless
-  server: '140.225.208.140'
-  port: 2083
-  uuid: e3c3b722-1264-4cdc-a97c-b0a1bb73cd67
-  tls: true
-  servername: speedtestmark.com
-  network: ws
-  ws-opts:
-    headers:
-      Host: speedtestmark.com
-    path: /vless-ws
-  client-fingerprint: chrome
-  udp: true
-- name: 其他 VLESS 103.238.227.211 372ms
-  type: vless
-  server: '103.238.227.211'
-  port: 21002
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  server: '103.106.229.177'
+  port: 21001
+  uuid: 67952583-8572-42e1-943d-0602794f885b
   udp: true
   tls: true
   servername: www.cloudflare.com
   network: tcp
   reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: f0e6a8bb98db3efd
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: a51c3ccb2320024a
   client-fingerprint: chrome
   skip-cert-verify: false
 proxy-groups:
@@ -39,24 +25,17 @@ proxy-groups:
   lazy: false
   max-failed-times: 3
   proxies:
-  - 德国 VLESS 140.225.208.140 218ms
-  - 其他 VLESS 103.238.227.211 372ms
+  - 其他 VLESS 103.106.229.177 105ms
 - name: 📍 其他
   type: select
   proxies:
   - 🚀 自动选择
-  - 其他 VLESS 103.238.227.211 372ms
-- name: 📍 德国
-  type: select
-  proxies:
-  - 🚀 自动选择
-  - 德国 VLESS 140.225.208.140 218ms
+  - 其他 VLESS 103.106.229.177 105ms
 - name: 🎯 全节点
   type: select
   proxies:
   - 🚀 自动选择
-  - 德国 VLESS 140.225.208.140 218ms
-  - 其他 VLESS 103.238.227.211 372ms
+  - 其他 VLESS 103.106.229.177 105ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:

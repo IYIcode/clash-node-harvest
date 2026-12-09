@@ -1,8 +1,8 @@
 # 免费优选节点
-# 生成时间: 2026-12-09 00:59:41 UTC
+# 生成时间: 2026-12-09 05:41:43 UTC
 # 存活节点: 1 / 存活率见日志
 proxies:
-- name: 其他 VLESS 103.106.229.177 105ms
+- name: 其他 VLESS 103.106.229.177 87ms
   type: vless
   server: '103.106.229.177'
   port: 21001
@@ -25,17 +25,17 @@ proxy-groups:
   lazy: false
   max-failed-times: 3
   proxies:
-  - 其他 VLESS 103.106.229.177 105ms
+  - 其他 VLESS 103.106.229.177 87ms
 - name: 📍 其他
   type: select
   proxies:
   - 🚀 自动选择
-  - 其他 VLESS 103.106.229.177 105ms
+  - 其他 VLESS 103.106.229.177 87ms
 - name: 🎯 全节点
   type: select
   proxies:
   - 🚀 自动选择
-  - 其他 VLESS 103.106.229.177 105ms
+  - 其他 VLESS 103.106.229.177 87ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:

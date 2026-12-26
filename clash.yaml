@@ -1,0 +1,3873 @@
+# 免费优选节点
+# 生成时间: 2026-12-26 09:17:30 UTC
+# 存活节点: 316 / 存活率见日志
+proxies:
+- name: 美国 VMESS 84.17.41.2 14ms
+  type: vmess
+  server: '84.17.41.2'
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+- name: 美国 SS 158.173.4.9 38ms
+  type: ss
+  server: '158.173.4.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 美国 VMESS 169.197.142.22 47ms
+  type: vmess
+  server: '169.197.142.22'
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+- name: 美国 SS 173.244.56.6 53ms
+  type: ss
+  server: '173.244.56.6'
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+  udp: false
+  skip-cert-verify: false
+- name: 美国 SS 173.244.56.9 53ms
+  type: ss
+  server: '173.244.56.9'
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+  udp: false
+  skip-cert-verify: false
+- name: 美国 VMESS 188.208.49.15 54ms
+  type: vmess
+  server: '188.208.49.15'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 其他 VMESS 129.146.77.248 54ms
+  type: vmess
+  server: '129.146.77.248'
+  port: 39495
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers: {}
+- name: 美国 SS 176.116.32.9 55ms
+  type: ss
+  server: '176.116.32.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 美国 VMESS 188.208.49.15 55ms
+  type: vmess
+  server: '188.208.49.15'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 美国 SS 188.208.49.18 55ms
+  type: ss
+  server: '188.208.49.18'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 新加坡 VLESS 104.18.37.154 55ms
+  type: vless
+  server: '104.18.37.154'
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  client-fingerprint: chrome
+  udp: true
+- name: 美国 VMESS 129.146.143.80 56ms
+  type: vmess
+  server: '129.146.143.80'
+  port: 48111
+  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+- name: 美国 VMESS 188.208.49.6 57ms
+  type: vmess
+  server: '188.208.49.6'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 加拿大 VMESS 134.195.196.211 59ms
+  type: vmess
+  server: '134.195.196.211'
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+  client-fingerprint: ''
+- name: 加拿大 SS 178.93.212.153 60ms
+  type: ss
+  server: '178.93.212.153'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 加拿大 SS 178.93.212.72 60ms
+  type: ss
+  server: '178.93.212.72'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 加拿大 VMESS 23.162.200.198 60ms
+  type: vmess
+  server: '23.162.200.198'
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+  client-fingerprint: ''
+- name: 加拿大 SS 178.93.212.18 61ms
+  type: ss
+  server: '178.93.212.18'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 加拿大 SS 178.93.212.198 61ms
+  type: ss
+  server: '178.93.212.198'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 加拿大 SS 178.93.212.63 62ms
+  type: ss
+  server: '178.93.212.63'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 加拿大 SS 178.93.212.36 62ms
+  type: ss
+  server: '178.93.212.36'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 加拿大 SS 178.93.212.27 62ms
+  type: ss
+  server: '178.93.212.27'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 加拿大 SS 178.93.212.117 63ms
+  type: ss
+  server: '178.93.212.117'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 以色列 VLESS 185.95.231.156 66ms
+  type: vless
+  server: '185.95.231.156'
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  udp: true
+  tls: true
+  servername: www.apple.com
+  network: tcp
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  skip-cert-verify: false
+- name: 美国 SS 216.106.176.112 67ms
+  type: ss
+  server: '216.106.176.112'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 墨西哥 VMESS 151.242.20.26 74ms
+  type: vmess
+  server: '151.242.20.26'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 墨西哥 VMESS 151.242.20.26 77ms
+  type: vmess
+  server: '151.242.20.26'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 新加坡 VLESS 162.159.153.209 78ms
+  type: vless
+  server: '162.159.153.209'
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  client-fingerprint: chrome
+  udp: true
+- name: 其他 SS 137.184.174.93 78ms
+  type: ss
+  server: '137.184.174.93'
+  port: 8080
+  password: 14fFPrbezE3HDZzsMOr6
+  cipher: rc4-md5
+  udp: false
+  skip-cert-verify: false
+- name: 墨西哥 SS 151.242.20.27 79ms
+  type: ss
+  server: '151.242.20.27'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 美国 SS 38.99.82.25 80ms
+  type: ss
+  server: '38.99.82.25'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 美国 VMESS 67.220.85.46 80ms
+  type: vmess
+  server: '67.220.85.46'
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+- name: 其他 SS 15.204.246.108 81ms
+  type: ss
+  server: '15.204.246.108'
+  port: 8881
+  password: kDWvXYZoTBcGkC4
+  cipher: aes-256-gcm
+  udp: false
+  skip-cert-verify: false
+- name: 美国 SS 67.220.74.31 84ms
+  type: ss
+  server: '67.220.74.31'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 美国 VMESS 38.91.107.49 84ms
+  type: vmess
+  server: '38.91.107.49'
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+- name: 美国 SS 216.122.186.45 85ms
+  type: ss
+  server: '216.122.186.45'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 美国 HYSTERIA2 209.50.228.248 85ms
+  type: hysteria2
+  server: '209.50.228.248'
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  tls: false
+  sni: ma2.freeguard.org
+  skip-cert-verify: false
+  udp: true
+- name: 美国 SS 15.204.247.244 85ms
+  type: ss
+  server: '15.204.247.244'
+  port: 4444
+  password: pKEW8JPByTVTLtM
+  cipher: aes-256-gcm
+  udp: false
+  skip-cert-verify: false
+- name: 美国 VMESS 38.110.1.246 85ms
+  type: vmess
+  server: '38.110.1.246'
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+- name: 加拿大 VLESS 209.200.246.148 88ms
+  type: vless
+  server: '209.200.246.148'
+  port: 443
+  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  network: tcp
+  reality-opts:
+    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
+    short-id: f98843107912e782
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  skip-cert-verify: false
+- name: 其他 SS 51.79.64.198 88ms
+  type: ss
+  server: '51.79.64.198'
+  port: 8119
+  password: cdBIDV42DCwnfIN
+  cipher: aes-256-gcm
+  udp: false
+  skip-cert-verify: false
+- name: 美国 HYSTERIA2 209.50.228.248 90ms
+  type: hysteria2
+  server: '209.50.228.248'
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  udp: true
+  tls: true
+  sni: ma2.freeguard.org
+- name: 美国 VLESS 47.253.226.114 107ms
+  type: vless
+  server: '47.253.226.114'
+  port: 443
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  network: tcp
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  skip-cert-verify: false
+- name: 日本 VMESS 172.111.146.64 113ms
+  type: vmess
+  server: '172.111.146.64'
+  port: 80
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: '172.111.146.64'
+- name: 日本 VLESS 172.111.146.64 116ms
+  type: vless
+  server: '172.111.146.64'
+  port: 80
+  uuid: 904f8ffa-4652-4076-8f2f-e586807840ec
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: join---i10vpn---join---i10vpn---join---i10vpn---join---i10vpn
+    path: /vless/
+  skip-cert-verify: false
+- name: 其他 VMESS 168.138.43.75 124ms
+  type: vmess
+  server: '168.138.43.75'
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: None
+  client-fingerprint: ''
+- name: 日本 SS 8.216.18.170 127ms
+  type: ss
+  server: '8.216.18.170'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 印尼 VLESS quasarzone.com 129ms
+  type: vless
+  server: quasarzone.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  client-fingerprint: chrome
+  udp: true
+- name: 日本 SS 8.216.6.19 130ms
+  type: ss
+  server: '8.216.6.19'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 日本 SS 8.216.17.189 130ms
+  type: ss
+  server: '8.216.17.189'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 韩国 VLESS 152.69.226.63 131ms
+  type: vless
+  server: '152.69.226.63'
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+- name: 日本 SS 8.211.174.60 131ms
+  type: ss
+  server: '8.211.174.60'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 日本 SS 8.216.18.189 131ms
+  type: ss
+  server: '8.216.18.189'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 日本 SS 8.216.9.151 135ms
+  type: ss
+  server: '8.216.9.151'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 日本 SS 8.211.130.59 135ms
+  type: ss
+  server: '8.211.130.59'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 SS 66.163.117.245 141ms
+  type: ss
+  server: '66.163.117.245'
+  port: 443
+  password: n87cM0Lv7Y3T
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 英国 SS 142.202.51.22 141ms
+  type: ss
+  server: '142.202.51.22'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 VMESS 38.114.120.97 141ms
+  type: vmess
+  server: '38.114.120.97'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 英国 SS 172.99.190.13 142ms
+  type: ss
+  server: '172.99.190.13'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 SS 149.7.16.66 142ms
+  type: ss
+  server: '149.7.16.66'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 SS 185.176.206.9 142ms
+  type: ss
+  server: '185.176.206.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 SS 38.114.120.97 142ms
+  type: ss
+  server: '38.114.120.97'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 SS 149.7.16.30 143ms
+  type: ss
+  server: '149.7.16.30'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 SS 172.99.190.149 143ms
+  type: ss
+  server: '172.99.190.149'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 SS 172.99.190.64 143ms
+  type: ss
+  server: '172.99.190.64'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 SS 38.114.120.191 144ms
+  type: ss
+  server: '38.114.120.191'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 SS 38.114.120.221 144ms
+  type: ss
+  server: '38.114.120.221'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 VMESS 38.114.120.97 144ms
+  type: vmess
+  server: '38.114.120.97'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 新西兰 SS 151.241.36.9 145ms
+  type: ss
+  server: '151.241.36.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 西班牙 SS 93.177.115.72 150ms
+  type: ss
+  server: '93.177.115.72'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 西班牙 SS 93.177.115.63 150ms
+  type: ss
+  server: '93.177.115.63'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 西班牙 SS 93.177.115.45 150ms
+  type: ss
+  server: '93.177.115.45'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 西班牙 SS 93.177.115.18 150ms
+  type: ss
+  server: '93.177.115.18'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 西班牙 SS 93.177.115.99 151ms
+  type: ss
+  server: '93.177.115.99'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 西班牙 SS 93.177.115.81 151ms
+  type: ss
+  server: '93.177.115.81'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 荷兰 SS 108.181.122.170 151ms
+  type: ss
+  server: '108.181.122.170'
+  port: 443
+  password: CJmTCCx7Ltud
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 德国 SS 64.204.147.81 152ms
+  type: ss
+  server: '64.204.147.81'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 HYSTERIA2 50.7.38.243 152ms
+  type: hysteria2
+  server: '50.7.38.243'
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  tls: false
+  sni: promo.betust.net
+  udp: true
+- name: 德国 VMESS 64.204.147.89 152ms
+  type: vmess
+  server: '64.204.147.89'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 其他 HYSTERIA2 50.7.38.243 153ms
+  type: hysteria2
+  server: '50.7.38.243'
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  udp: true
+  tls: true
+  sni: promo.betust.net
+- name: 德国 SS 64.204.147.135 153ms
+  type: ss
+  server: '64.204.147.135'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 德国 VMESS 64.204.147.53 153ms
+  type: vmess
+  server: '64.204.147.53'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 法国 VLESS 62.210.24.143 153ms
+  type: vless
+  server: '62.210.24.143'
+  port: 32202
+  uuid: 28148be2-61a7-4f36-8adb-030cc9f82bd0
+  udp: true
+  tls: true
+  servername: www.amazon.com
+  network: xhttp
+  xhttp-opts:
+    path: /G3EEoH63
+  reality-opts:
+    public-key: bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc
+    short-id: f57d8f26
+  client-fingerprint: firefox
+  skip-cert-verify: false
+- name: 西班牙 SS 93.177.115.9 154ms
+  type: ss
+  server: '93.177.115.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 德国 SS 64.204.147.180 155ms
+  type: ss
+  server: '64.204.147.180'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 法国 SS 167.17.64.175 155ms
+  type: ss
+  server: '167.17.64.175'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 德国 VMESS 64.204.147.161 155ms
+  type: vmess
+  server: '64.204.147.161'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 德国 VMESS 64.204.147.89 155ms
+  type: vmess
+  server: '64.204.147.89'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 德国 VMESS 64.204.147.53 155ms
+  type: vmess
+  server: '64.204.147.53'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: '德国 VMESS 64.204.147.161 155ms #2'
+  type: vmess
+  server: '64.204.147.161'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 德国 VMESS 64.204.147.69 155ms
+  type: vmess
+  server: '64.204.147.69'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 法国 SS 167.17.64.87 156ms
+  type: ss
+  server: '167.17.64.87'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 法国 SS 172.99.189.142 156ms
+  type: ss
+  server: '172.99.189.142'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 英国 SS 198.244.202.215 157ms
+  type: ss
+  server: '198.244.202.215'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 荷兰 SS 217.217.212.54 157ms
+  type: ss
+  server: '217.217.212.54'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 德国 VMESS 64.204.147.251 157ms
+  type: vmess
+  server: '64.204.147.251'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 德国 VMESS 64.204.147.69 157ms
+  type: vmess
+  server: '64.204.147.69'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 其他 SS 109.201.152.181 157ms
+  type: ss
+  server: '109.201.152.181'
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-cfb
+  udp: false
+  skip-cert-verify: false
+- name: 英国 VLESS 57.129.131.200 158ms
+  type: vless
+  server: '57.129.131.200'
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+- name: 其他 SS 158.173.197.18 158ms
+  type: ss
+  server: '158.173.197.18'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 法国 SS 38.109.228.162 158ms
+  type: ss
+  server: '38.109.228.162'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 SS 158.173.199.9 158ms
+  type: ss
+  server: '158.173.199.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 荷兰 SS 217.217.212.36 158ms
+  type: ss
+  server: '217.217.212.36'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 SS 193.29.139.234 158ms
+  type: ss
+  server: '193.29.139.234'
+  port: 8080
+  password: 4a2rfixophdjffa8KVA4Aa
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 法国 SS 167.17.64.27 159ms
+  type: ss
+  server: '167.17.64.27'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 荷兰 SS 89.222.112.197 159ms
+  type: ss
+  server: '89.222.112.197'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 西班牙 VLESS es1.efv.me 159ms
+  type: vless
+  server: es1.efv.me
+  port: 443
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  udp: true
+  tls: true
+  servername: es1.efv.me
+  network: xhttp
+  xhttp-opts:
+    host: es1.efv.me
+    mode: stream-one
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+  client-fingerprint: chrome
+- name: 荷兰 SS 193.29.139.234 159ms
+  type: ss
+  server: '193.29.139.234'
+  port: 8080
+  password: 4a2rfixophdjffa8KVA4Aa
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  network: tcp
+  skip-cert-verify: false
+- name: 法国 VLESS ov-france1.09vpn.com 160ms
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  udp: true
+  servername: ov-france1.09vpn.com
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 法国 SS 38.109.228.144 160ms
+  type: ss
+  server: '38.109.228.144'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 法国 SS 38.109.228.110 160ms
+  type: ss
+  server: '38.109.228.110'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 SS 95.134.118.18 160ms
+  type: ss
+  server: '95.134.118.18'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 SS 158.173.196.73 160ms
+  type: ss
+  server: '158.173.196.73'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 荷兰 SS 193.29.139.198 160ms
+  type: ss
+  server: '193.29.139.198'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 荷兰 SS 193.29.139.223 160ms
+  type: ss
+  server: '193.29.139.223'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 法国 SS 23.162.152.22 161ms
+  type: ss
+  server: '23.162.152.22'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 SS 158.173.196.82 161ms
+  type: ss
+  server: '158.173.196.82'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 荷兰 SS 193.29.139.235 161ms
+  type: ss
+  server: '193.29.139.235'
+  port: 443
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 VLESS 163.172.214.188 161ms
+  type: vless
+  server: '163.172.214.188'
+  port: 80
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless/
+  skip-cert-verify: false
+- name: 其他 SS 146.70.61.37 161ms
+  type: ss
+  server: '146.70.61.37'
+  port: 8080
+  password: 14fFPrbezE3HDZzsMOr6
+  cipher: rc4-md5
+  udp: false
+  skip-cert-verify: false
+- name: 德国 SS 95.177.109.35 162ms
+  type: ss
+  server: '95.177.109.35'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 德国 SS 82.153.62.99 162ms
+  type: ss
+  server: '82.153.62.99'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 德国 SS 82.153.62.145 162ms
+  type: ss
+  server: '82.153.62.145'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 法国 SS 38.109.228.210 162ms
+  type: ss
+  server: '38.109.228.210'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 法国 SS 167.17.64.22 162ms
+  type: ss
+  server: '167.17.64.22'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 香港 SS 151.247.44.9 162ms
+  type: ss
+  server: '151.247.44.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 德国 VMESS 82.153.62.44 162ms
+  type: vmess
+  server: '82.153.62.44'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 德国 SS 82.153.62.54 163ms
+  type: ss
+  server: '82.153.62.54'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 德国 SS 82.153.62.18 163ms
+  type: ss
+  server: '82.153.62.18'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 法国 SS 178.92.58.36 163ms
+  type: ss
+  server: '178.92.58.36'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 澳大利亚 SS 158.173.18.9 164ms
+  type: ss
+  server: '158.173.18.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 SS 193.29.139.168 164ms
+  type: ss
+  server: '193.29.139.168'
+  port: 8080
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 其他 SS 193.29.139.212 164ms
+  type: ss
+  server: '193.29.139.212'
+  port: 8080
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 澳大利亚 SS 158.173.18.209 165ms
+  type: ss
+  server: '158.173.18.209'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 德国 VMESS 82.153.62.44 165ms
+  type: vmess
+  server: '82.153.62.44'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 英国 VLESS 57.129.132.223 165ms
+  type: vless
+  server: '57.129.132.223'
+  port: 80
+  uuid: 9e20b04d-5a81-4e16-b421-01e502f0aac6
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: google.com
+    path: /vless/
+  skip-cert-verify: false
+- name: 荷兰 SS 193.29.139.147 165ms
+  type: ss
+  server: '193.29.139.147'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 英国 SS 141.98.101.178 166ms
+  type: ss
+  server: '141.98.101.178'
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+  udp: true
+- name: 法国 VLESS 145.223.68.58 166ms
+  type: vless
+  server: '145.223.68.58'
+  port: 443
+  uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  network: tcp
+  reality-opts:
+    public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
+    short-id: a44ff7d2e80213c2
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  skip-cert-verify: false
+- name: 法国 VLESS ov-france1.09vpn.com 166ms
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+  skip-cert-verify: false
+- name: 瑞士 SS 82.153.233.9 168ms
+  type: ss
+  server: '82.153.233.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 82.153.233.63 168ms
+  type: ss
+  server: '82.153.233.63'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 186.190.215.171 168ms
+  type: ss
+  server: '186.190.215.171'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 186.190.215.177 168ms
+  type: ss
+  server: '186.190.215.177'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 186.190.215.207 168ms
+  type: ss
+  server: '186.190.215.207'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 西班牙 SS 108.181.121.170 168ms
+  type: ss
+  server: '108.181.121.170'
+  port: 443
+  password: qItG8SueYQcP
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 瑞士 SS 186.190.215.25 169ms
+  type: ss
+  server: '186.190.215.25'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 178.94.213.18 169ms
+  type: ss
+  server: '178.94.213.18'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 186.190.215.60 169ms
+  type: ss
+  server: '186.190.215.60'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 79.127.184.118 169ms
+  type: ss
+  server: '79.127.184.118'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 23.166.88.65 169ms
+  type: ss
+  server: '23.166.88.65'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 23.166.88.63 169ms
+  type: ss
+  server: '23.166.88.63'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 23.166.88.147 169ms
+  type: ss
+  server: '23.166.88.147'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞士 SS 82.153.233.81 170ms
+  type: ss
+  server: '82.153.233.81'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 SS 103.36.91.32 170ms
+  type: ss
+  server: '103.36.91.32'
+  port: 8388
+  password: asd123456
+  cipher: chacha20-ietf
+  udp: false
+  skip-cert-verify: false
+- name: 法国 VLESS 152.228.162.19 171ms
+  type: vless
+  server: '152.228.162.19'
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless/
+  skip-cert-verify: false
+- name: 瑞士 SS 79.127.184.75 172ms
+  type: ss
+  server: '79.127.184.75'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 捷克 SS 152.233.16.130 174ms
+  type: ss
+  server: '152.233.16.130'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 SS 202.50.253.63 175ms
+  type: ss
+  server: '202.50.253.63'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 VMESS 202.50.253.69 175ms
+  type: vmess
+  server: '202.50.253.69'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: '意大利 VMESS 202.50.253.69 175ms #2'
+  type: vmess
+  server: '202.50.253.69'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 英国 SS 158.173.134.9 176ms
+  type: ss
+  server: '158.173.134.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 波兰 SS 178.95.224.9 176ms
+  type: ss
+  server: '178.95.224.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞典 SS 151.247.88.9 176ms
+  type: ss
+  server: '151.247.88.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞典 SS 45.159.13.9 176ms
+  type: ss
+  server: '45.159.13.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 SS 188.191.111.29 177ms
+  type: ss
+  server: '188.191.111.29'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 SS 202.50.253.119 177ms
+  type: ss
+  server: '202.50.253.119'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 SS 202.50.253.90 177ms
+  type: ss
+  server: '202.50.253.90'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞典 SS 151.247.88.27 177ms
+  type: ss
+  server: '151.247.88.27'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 SS 202.50.253.54 177ms
+  type: ss
+  server: '202.50.253.54'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: false
+  skip-cert-verify: false
+- name: 意大利 SS 202.50.253.36 177ms
+  type: ss
+  server: '202.50.253.36'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 波兰 SS 84.20.4.84 178ms
+  type: ss
+  server: '84.20.4.84'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 葡萄牙 SS 185.231.233.146 178ms
+  type: ss
+  server: '185.231.233.146'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 SS 202.50.253.18 178ms
+  type: ss
+  server: '202.50.253.18'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 SS 202.50.253.81 179ms
+  type: ss
+  server: '202.50.253.81'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞典 SS 151.247.88.63 179ms
+  type: ss
+  server: '151.247.88.63'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 SS 202.50.253.45 179ms
+  type: ss
+  server: '202.50.253.45'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: false
+  skip-cert-verify: false
+- name: 意大利 SS 202.50.253.36 180ms
+  type: ss
+  server: '202.50.253.36'
+  port: 2999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 HYSTERIA2 66.90.116.144 180ms
+  type: hysteria2
+  server: '66.90.116.144'
+  port: 443
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  tls: false
+  sni: app.streamru30.net
+  udp: true
+- name: 意大利 SS 202.50.253.101 181ms
+  type: ss
+  server: '202.50.253.101'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞典 SS 138.199.55.243 182ms
+  type: ss
+  server: '138.199.55.243'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 SS 5.188.181.201 182ms
+  type: ss
+  server: '5.188.181.201'
+  port: 9025
+  password: XPtzA9sCug3SPR4c
+  cipher: aes-256-cfb
+  udp: false
+  skip-cert-verify: false
+- name: 意大利 SS 202.50.253.99 182ms
+  type: ss
+  server: '202.50.253.99'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 SS 202.50.253.27 182ms
+  type: ss
+  server: '202.50.253.27'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 瑞典 VLESS 138.124.86.230 183ms
+  type: vless
+  server: '138.124.86.230'
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  udp: true
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  alpn:
+  - h2
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: 意大利 SS 57.131.27.21 184ms
+  type: ss
+  server: '57.131.27.21'
+  port: 8388
+  password: itzvpn@321
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 SS 202.50.253.72 185ms
+  type: ss
+  server: '202.50.253.72'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 HYSTERIA2 91.211.27.231 187ms
+  type: hysteria2
+  server: '91.211.27.231'
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  tls: true
+  sni: '91.211.27.231'
+- name: 巴西 VMESS 151.244.213.24 188ms
+  type: vmess
+  server: '151.244.213.24'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 巴西 VMESS 151.244.213.6 188ms
+  type: vmess
+  server: '151.244.213.6'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 巴西 VMESS 151.244.213.53 189ms
+  type: vmess
+  server: '151.244.213.53'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 法国 VLESS 161.97.160.224 190ms
+  type: vless
+  server: '161.97.160.224'
+  port: 443
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  udp: true
+  tls: true
+  servername: passport.yandex.ru
+  network: tcp
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  skip-cert-verify: false
+- name: 奥地利 SS 152.53.1.57 191ms
+  type: ss
+  server: '152.53.1.57'
+  port: 8388
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 巴西 SS 151.244.213.27 191ms
+  type: ss
+  server: '151.244.213.27'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 意大利 SS 185.164.175.81 191ms
+  type: ss
+  server: '185.164.175.81'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 巴西 SS 151.244.213.54 191ms
+  type: ss
+  server: '151.244.213.54'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 巴西 VMESS 151.244.213.33 191ms
+  type: vmess
+  server: '151.244.213.33'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 巴西 VMESS 151.244.213.51 191ms
+  type: vmess
+  server: '151.244.213.51'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 巴西 SS 151.244.213.45 192ms
+  type: ss
+  server: '151.244.213.45'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 巴西 VMESS 151.244.213.6 192ms
+  type: vmess
+  server: '151.244.213.6'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 巴西 VMESS 151.244.213.35 192ms
+  type: vmess
+  server: '151.244.213.35'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 巴西 VMESS 151.244.213.42 192ms
+  type: vmess
+  server: '151.244.213.42'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 巴西 VMESS 151.244.213.26 192ms
+  type: vmess
+  server: '151.244.213.26'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 其他 TROJAN sclass-c2.catcat321.com 192ms
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  network: tcp
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: '巴西 VMESS 151.244.213.35 192ms #2'
+  type: vmess
+  server: '151.244.213.35'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 巴西 VMESS 151.244.213.33 192ms
+  type: vmess
+  server: '151.244.213.33'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 巴西 VMESS 151.244.213.62 192ms
+  type: vmess
+  server: '151.244.213.62'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 巴西 SS 151.244.213.9 193ms
+  type: ss
+  server: '151.244.213.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 巴西 VMESS 151.244.213.51 193ms
+  type: vmess
+  server: '151.244.213.51'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 巴西 VMESS 151.244.213.26 193ms
+  type: vmess
+  server: '151.244.213.26'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 巴西 VMESS 151.244.213.62 194ms
+  type: vmess
+  server: '151.244.213.62'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 其他 HYSTERIA2 179.61.138.145 194ms
+  type: hysteria2
+  server: '179.61.138.145'
+  port: 36264
+  password: vpnJEY
+  tls: false
+  sni: de2.jey.cc.cd
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  skip-cert-verify: true
+  udp: true
+- name: 巴西 VMESS 151.244.213.42 194ms
+  type: vmess
+  server: '151.244.213.42'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 巴西 VMESS 151.244.213.24 194ms
+  type: vmess
+  server: '151.244.213.24'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 其他 HYSTERIA2 134.65.224.86 195ms
+  type: hysteria2
+  server: '134.65.224.86'
+  port: 33000
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  udp: true
+  tls: true
+  sni: hy1.kipfel.dev
+- name: 新加坡 VMESS 91.124.168.6 195ms
+  type: vmess
+  server: '91.124.168.6'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: 巴西 VMESS 151.244.213.53 195ms
+  type: vmess
+  server: '151.244.213.53'
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 其他 SS 130.49.189.158 196ms
+  type: ss
+  server: '130.49.189.158'
+  port: 43558
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 其他 HYSTERIA2 91.211.27.231 196ms
+  type: hysteria2
+  server: '91.211.27.231'
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  tls: false
+  udp: true
+- name: 韩国 VMESS 217.142.138.61 196ms
+  type: vmess
+  server: '217.142.138.61'
+  port: 80
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: http
+  http-opts:
+    path:
+    - /
+    headers: {}
+- name: 荷兰 SS 178.83.185.156 198ms
+  type: ss
+  server: '178.83.185.156'
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 新加坡 SS 149.88.106.74 198ms
+  type: ss
+  server: '149.88.106.74'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 HYSTERIA2 134.65.224.86 198ms
+  type: hysteria2
+  server: '134.65.224.86'
+  port: 33000
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  tls: false
+  sni: hy1.kipfel.dev
+  udp: true
+- name: 以色列 SS 79.176.255.9 199ms
+  type: ss
+  server: '79.176.255.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 以色列 SS 79.176.255.18 200ms
+  type: ss
+  server: '79.176.255.18'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 德国 VLESS 103.27.157.212 200ms
+  type: vless
+  server: '103.27.157.212'
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: de1.relaysurf.icu
+  network: xhttp
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  client-fingerprint: firefox
+- name: 其他 VLESS 132.243.65.220 200ms
+  type: vless
+  server: '132.243.65.220'
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee3.relayhub.icu
+  alpn:
+  - h2
+  - http/1.1
+  network: xhttp
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  client-fingerprint: chrome
+- name: 新加坡 SS 158.173.142.9 201ms
+  type: ss
+  server: '158.173.142.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 新加坡 VMESS 91.124.168.6 203ms
+  type: vmess
+  server: '91.124.168.6'
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 其他 VLESS 132.243.65.76 203ms
+  type: vless
+  server: '132.243.65.76'
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee2.relaysurf.icu
+  network: xhttp
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  client-fingerprint: firefox
+- name: 荷兰 VLESS 152.70.58.201 203ms
+  type: vless
+  server: '152.70.58.201'
+  port: 443
+  uuid: 8892e34a-339b-4526-b88d-cf68c516231c
+  udp: true
+  tls: true
+  servername: www.nvidia.com
+  network: tcp
+  reality-opts:
+    public-key: Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28
+    short-id: 52c723e0fad49689
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  skip-cert-verify: false
+- name: 新加坡 VMESS 149.88.23.202 203ms
+  type: vmess
+  server: '149.88.23.202'
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+  client-fingerprint: ''
+- name: 其他 HYSTERIA2 66.90.116.144 204ms
+  type: hysteria2
+  server: '66.90.116.144'
+  port: 443
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  udp: true
+  tls: true
+  sni: app.streamru30.net
+- name: 新加坡 SS 91.124.168.9 204ms
+  type: ss
+  server: '91.124.168.9'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 新加坡 SS 149.88.107.74 205ms
+  type: ss
+  server: '149.88.107.74'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 荷兰 SS 82.38.31.178 207ms
+  type: ss
+  server: '82.38.31.178'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 其他 VLESS 132.243.65.36 207ms
+  type: vless
+  server: '132.243.65.36'
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee1.relayhub.icu
+  alpn:
+  - h2
+  - http/1.1
+  network: xhttp
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  client-fingerprint: chrome
+- name: 新加坡 VMESS 149.88.23.207 207ms
+  type: vmess
+  server: '149.88.23.207'
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+- name: 新加坡 SS 149.88.107.47 210ms
+  type: ss
+  server: '149.88.107.47'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 其他 HYSTERIA2 179.61.138.145 211ms
+  type: hysteria2
+  server: '179.61.138.145'
+  port: 36264
+  password: vpnJEY
+  udp: true
+  tls: true
+  sni: de2.jey.cc.cd
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  skip-cert-verify: true
+- name: 马来西亚 SS 152.233.3.33 211ms
+  type: ss
+  server: '152.233.3.33'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 荷兰 SS 82.38.31.46 214ms
+  type: ss
+  server: '82.38.31.46'
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 荷兰 SS 82.38.31.181 214ms
+  type: ss
+  server: '82.38.31.181'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 荷兰 SS 82.38.31.216 214ms
+  type: ss
+  server: '82.38.31.216'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 荷兰 SS 82.38.31.202 214ms
+  type: ss
+  server: '82.38.31.202'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.189 214ms
+  type: ss
+  server: '82.38.31.189'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.214 214ms
+  type: ss
+  server: '82.38.31.214'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.200 214ms
+  type: ss
+  server: '82.38.31.200'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 其他 SS 82.38.31.176 214ms
+  type: ss
+  server: '82.38.31.176'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 其他 VMESS 47.250.135.244 214ms
+  type: vmess
+  server: '47.250.135.244'
+  port: 10000
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: tcp
+  client-fingerprint: ''
+- name: 荷兰 SS 82.38.31.207 215ms
+  type: ss
+  server: '82.38.31.207'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 荷兰 SS 82.38.31.184 215ms
+  type: ss
+  server: '82.38.31.184'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.194 215ms
+  type: ss
+  server: '82.38.31.194'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.217 215ms
+  type: ss
+  server: '82.38.31.217'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.190 215ms
+  type: ss
+  server: '82.38.31.190'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.193 215ms
+  type: ss
+  server: '82.38.31.193'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.203 216ms
+  type: ss
+  server: '82.38.31.203'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 荷兰 SS 82.38.31.213 216ms
+  type: ss
+  server: '82.38.31.213'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 荷兰 SS 82.38.31.186 216ms
+  type: ss
+  server: '82.38.31.186'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.49 216ms
+  type: ss
+  server: '82.38.31.49'
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.191 216ms
+  type: ss
+  server: '82.38.31.191'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.210 216ms
+  type: ss
+  server: '82.38.31.210'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.35 217ms
+  type: ss
+  server: '82.38.31.35'
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.48 217ms
+  type: ss
+  server: '82.38.31.48'
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.179 217ms
+  type: ss
+  server: '82.38.31.179'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.199 217ms
+  type: ss
+  server: '82.38.31.199'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.185 217ms
+  type: ss
+  server: '82.38.31.185'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.156 217ms
+  type: ss
+  server: '82.38.31.156'
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.192 218ms
+  type: ss
+  server: '82.38.31.192'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.195 218ms
+  type: ss
+  server: '82.38.31.195'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.215 218ms
+  type: ss
+  server: '82.38.31.215'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.39 218ms
+  type: ss
+  server: '82.38.31.39'
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.212 219ms
+  type: ss
+  server: '82.38.31.212'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.206 219ms
+  type: ss
+  server: '82.38.31.206'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.47 219ms
+  type: ss
+  server: '82.38.31.47'
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.187 221ms
+  type: ss
+  server: '82.38.31.187'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.201 222ms
+  type: ss
+  server: '82.38.31.201'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 荷兰 SS 82.38.31.180 222ms
+  type: ss
+  server: '82.38.31.180'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.208 222ms
+  type: ss
+  server: '82.38.31.208'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.162 223ms
+  type: ss
+  server: '82.38.31.162'
+  port: 443
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 荷兰 SS 82.38.31.198 226ms
+  type: ss
+  server: '82.38.31.198'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.211 229ms
+  type: ss
+  server: '82.38.31.211'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 其他 SS 45.133.192.254 231ms
+  type: ss
+  server: '45.133.192.254'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 荷兰 SS 82.38.31.182 231ms
+  type: ss
+  server: '82.38.31.182'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 荷兰 SS 82.38.31.183 237ms
+  type: ss
+  server: '82.38.31.183'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 越南 VLESS 150.95.109.109 241ms
+  type: vless
+  server: '150.95.109.109'
+  port: 2086
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+  udp: true
+- name: 荷兰 SS 82.38.31.205 241ms
+  type: ss
+  server: '82.38.31.205'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 泰国 VLESS aisplay.ais.co.th 256ms
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  servername: aisplay.ais.co.th
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 其他 VMESS 156.245.232.239 257ms
+  type: vmess
+  server: '156.245.232.239'
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers: {}
+- name: 新加坡 VLESS 172.64.150.17 261ms
+  type: vless
+  server: '172.64.150.17'
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  client-fingerprint: chrome
+  udp: true
+- name: 俄罗斯 SS 31.77.143.194 263ms
+  type: ss
+  server: '31.77.143.194'
+  port: 41697
+  password: wVLeGJNfDXwqQflLCSryq2
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 加拿大 SS 51.222.12.127 275ms
+  type: ss
+  server: '51.222.12.127'
+  port: 445
+  password: zDNVedRFPQexG9v
+  cipher: aes-256-gcm
+  udp: true
+- name: 阿联酋 VLESS uae.unixzone.us 275ms
+  type: vless
+  server: uae.unixzone.us
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: uae.unixzone.us
+    path: /
+  skip-cert-verify: false
+- name: 阿联酋 VLESS 84.235.244.108 279ms
+  type: vless
+  server: '84.235.244.108'
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  servername: uae.unixzone.us
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 其他 VMESS 38.107.234.57 283ms
+  type: vmess
+  server: '38.107.234.57'
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: '38.107.234.57'
+- name: 荷兰 SS 82.38.31.204 286ms
+  type: ss
+  server: '82.38.31.204'
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+  udp: false
+  skip-cert-verify: false
+- name: 南非 SS 102.37.156.224 295ms
+  type: ss
+  server: '102.37.156.224'
+  port: 443
+  password: aduB9HGxQHjA2SBMRjkHX6
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 阿联酋 VLESS 95.174.68.188 297ms
+  type: vless
+  server: '95.174.68.188'
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  servername: '95.174.68.188'
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: '95.174.68.188'
+- name: 日本 SS 8.216.15.30 322ms
+  type: ss
+  server: '8.216.15.30'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 加拿大 VLESS 130.12.242.106 327ms
+  type: vless
+  server: '130.12.242.106'
+  port: 443
+  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+  udp: true
+  tls: true
+  servername: deepl.com
+  network: tcp
+  reality-opts:
+    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
+    short-id: 15affa0af66dfc79
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  skip-cert-verify: false
+- name: 日本 SS 8.209.249.190 329ms
+  type: ss
+  server: '8.209.249.190'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 日本 SS 8.209.221.90 335ms
+  type: ss
+  server: '8.209.221.90'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 越南 SS 123.31.38.177 336ms
+  type: ss
+  server: '123.31.38.177'
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 日本 SS 8.216.16.102 345ms
+  type: ss
+  server: '8.216.16.102'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 新加坡 VLESS www.hltv.org 345ms
+  type: vless
+  server: www.hltv.org
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  client-fingerprint: chrome
+  udp: true
+- name: 日本 SS 47.74.18.249 348ms
+  type: ss
+  server: '47.74.18.249'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 俄罗斯 VLESS austria3.tofreedom.ru 360ms
+  type: vless
+  server: austria3.tofreedom.ru
+  port: 8443
+  uuid: 0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7
+  udp: true
+  tls: true
+  servername: austria3.tofreedom.ru
+  network: xhttp
+  xhttp-opts:
+    host: austria3.tofreedom.ru
+    mode: auto
+    path: /
+  client-fingerprint: firefox
+- name: 其他 HYSTERIA2 31.56.184.37 375ms
+  type: hysteria2
+  server: '31.56.184.37'
+  port: 37447
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  tls: false
+  sni: sin.wolfrzb.com
+  udp: true
+- name: 其他 HYSTERIA2 31.56.184.37 394ms
+  type: hysteria2
+  server: '31.56.184.37'
+  port: 37447
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  udp: true
+  tls: true
+  sni: sin.wolfrzb.com
+- name: 日本 SS 8.216.14.94 549ms
+  type: ss
+  server: '8.216.14.94'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 美国 VMESS hs.tkgcloud.cn 588ms
+  type: vmess
+  server: hs.tkgcloud.cn
+  port: 55590
+  uuid: 0ce793cc-4078-4518-960a-892130488fd0
+  cipher: auto
+  alterId: 0
+  udp: true
+  network: tcp
+- name: 日本 SS 47.74.17.125 942ms
+  type: ss
+  server: '47.74.17.125'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 日本 SS 8.209.245.25 944ms
+  type: ss
+  server: '8.209.245.25'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 美国 VMESS hs.tkgcloud.cn 1021ms
+  type: vmess
+  server: hs.tkgcloud.cn
+  port: 55590
+  uuid: 0ce793cc-4078-4518-960a-892130488fd0
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  alpn:
+  - ''
+  skip-cert-verify: true
+- name: 日本 VLESS 172.67.156.147 1264ms
+  type: vless
+  server: '172.67.156.147'
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
+  client-fingerprint: chrome
+  skip-cert-verify: false
+- name: 日本 SS 8.216.6.223 1801ms
+  type: ss
+  server: '8.216.6.223'
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+proxy-groups:
+- name: 🚀 自动选择
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 30
+  lazy: false
+  max-failed-times: 3
+  proxies:
+  - 美国 VMESS 84.17.41.2 14ms
+  - 美国 SS 158.173.4.9 38ms
+  - 美国 VMESS 169.197.142.22 47ms
+  - 美国 SS 173.244.56.6 53ms
+  - 美国 SS 173.244.56.9 53ms
+  - 美国 VMESS 188.208.49.15 54ms
+  - 其他 VMESS 129.146.77.248 54ms
+  - 美国 SS 176.116.32.9 55ms
+  - 美国 VMESS 188.208.49.15 55ms
+  - 美国 SS 188.208.49.18 55ms
+  - 新加坡 VLESS 104.18.37.154 55ms
+  - 美国 VMESS 129.146.143.80 56ms
+  - 美国 VMESS 188.208.49.6 57ms
+  - 加拿大 VMESS 134.195.196.211 59ms
+  - 加拿大 SS 178.93.212.153 60ms
+  - 加拿大 SS 178.93.212.72 60ms
+  - 加拿大 VMESS 23.162.200.198 60ms
+  - 加拿大 SS 178.93.212.18 61ms
+  - 加拿大 SS 178.93.212.198 61ms
+  - 加拿大 SS 178.93.212.63 62ms
+  - 加拿大 SS 178.93.212.36 62ms
+  - 加拿大 SS 178.93.212.27 62ms
+  - 加拿大 SS 178.93.212.117 63ms
+  - 以色列 VLESS 185.95.231.156 66ms
+  - 美国 SS 216.106.176.112 67ms
+  - 墨西哥 VMESS 151.242.20.26 74ms
+  - 墨西哥 VMESS 151.242.20.26 77ms
+  - 新加坡 VLESS 162.159.153.209 78ms
+  - 其他 SS 137.184.174.93 78ms
+  - 墨西哥 SS 151.242.20.27 79ms
+  - 美国 SS 38.99.82.25 80ms
+  - 美国 VMESS 67.220.85.46 80ms
+  - 其他 SS 15.204.246.108 81ms
+  - 美国 SS 67.220.74.31 84ms
+  - 美国 VMESS 38.91.107.49 84ms
+  - 美国 SS 216.122.186.45 85ms
+  - 美国 HYSTERIA2 209.50.228.248 85ms
+  - 美国 SS 15.204.247.244 85ms
+  - 美国 VMESS 38.110.1.246 85ms
+  - 加拿大 VLESS 209.200.246.148 88ms
+  - 其他 SS 51.79.64.198 88ms
+  - 美国 HYSTERIA2 209.50.228.248 90ms
+  - 美国 VLESS 47.253.226.114 107ms
+  - 日本 VMESS 172.111.146.64 113ms
+  - 日本 VLESS 172.111.146.64 116ms
+  - 其他 VMESS 168.138.43.75 124ms
+  - 日本 SS 8.216.18.170 127ms
+  - 印尼 VLESS quasarzone.com 129ms
+  - 日本 SS 8.216.6.19 130ms
+  - 日本 SS 8.216.17.189 130ms
+  - 韩国 VLESS 152.69.226.63 131ms
+  - 日本 SS 8.211.174.60 131ms
+  - 日本 SS 8.216.18.189 131ms
+  - 日本 SS 8.216.9.151 135ms
+  - 日本 SS 8.211.130.59 135ms
+  - 英国 SS 66.163.117.245 141ms
+  - 英国 SS 142.202.51.22 141ms
+  - 英国 VMESS 38.114.120.97 141ms
+  - 英国 SS 172.99.190.13 142ms
+  - 英国 SS 149.7.16.66 142ms
+  - 英国 SS 185.176.206.9 142ms
+  - 英国 SS 38.114.120.97 142ms
+  - 英国 SS 149.7.16.30 143ms
+  - 英国 SS 172.99.190.149 143ms
+  - 英国 SS 172.99.190.64 143ms
+  - 英国 SS 38.114.120.191 144ms
+  - 英国 SS 38.114.120.221 144ms
+  - 英国 VMESS 38.114.120.97 144ms
+  - 新西兰 SS 151.241.36.9 145ms
+  - 西班牙 SS 93.177.115.72 150ms
+  - 西班牙 SS 93.177.115.63 150ms
+  - 西班牙 SS 93.177.115.45 150ms
+  - 西班牙 SS 93.177.115.18 150ms
+  - 西班牙 SS 93.177.115.99 151ms
+  - 西班牙 SS 93.177.115.81 151ms
+  - 荷兰 SS 108.181.122.170 151ms
+  - 德国 SS 64.204.147.81 152ms
+  - 其他 HYSTERIA2 50.7.38.243 152ms
+  - 德国 VMESS 64.204.147.89 152ms
+  - 其他 HYSTERIA2 50.7.38.243 153ms
+  - 德国 SS 64.204.147.135 153ms
+  - 德国 VMESS 64.204.147.53 153ms
+  - 法国 VLESS 62.210.24.143 153ms
+  - 西班牙 SS 93.177.115.9 154ms
+  - 德国 SS 64.204.147.180 155ms
+  - 法国 SS 167.17.64.175 155ms
+  - 德国 VMESS 64.204.147.161 155ms
+  - 德国 VMESS 64.204.147.89 155ms
+  - 德国 VMESS 64.204.147.53 155ms
+  - '德国 VMESS 64.204.147.161 155ms #2'
+  - 德国 VMESS 64.204.147.69 155ms
+  - 法国 SS 167.17.64.87 156ms
+  - 法国 SS 172.99.189.142 156ms
+  - 英国 SS 198.244.202.215 157ms
+  - 荷兰 SS 217.217.212.54 157ms
+  - 德国 VMESS 64.204.147.251 157ms
+  - 德国 VMESS 64.204.147.69 157ms
+  - 其他 SS 109.201.152.181 157ms
+  - 英国 VLESS 57.129.131.200 158ms
+  - 其他 SS 158.173.197.18 158ms
+  - 法国 SS 38.109.228.162 158ms
+  - 其他 SS 158.173.199.9 158ms
+  - 荷兰 SS 217.217.212.36 158ms
+  - 其他 SS 193.29.139.234 158ms
+  - 法国 SS 167.17.64.27 159ms
+  - 荷兰 SS 89.222.112.197 159ms
+  - 西班牙 VLESS es1.efv.me 159ms
+  - 荷兰 SS 193.29.139.234 159ms
+  - 法国 VLESS ov-france1.09vpn.com 160ms
+  - 法国 SS 38.109.228.144 160ms
+  - 法国 SS 38.109.228.110 160ms
+  - 其他 SS 95.134.118.18 160ms
+  - 其他 SS 158.173.196.73 160ms
+  - 荷兰 SS 193.29.139.198 160ms
+  - 荷兰 SS 193.29.139.223 160ms
+  - 法国 SS 23.162.152.22 161ms
+  - 其他 SS 158.173.196.82 161ms
+  - 荷兰 SS 193.29.139.235 161ms
+  - 荷兰 VLESS 163.172.214.188 161ms
+  - 其他 SS 146.70.61.37 161ms
+  - 德国 SS 95.177.109.35 162ms
+  - 德国 SS 82.153.62.99 162ms
+  - 德国 SS 82.153.62.145 162ms
+  - 法国 SS 38.109.228.210 162ms
+  - 法国 SS 167.17.64.22 162ms
+  - 香港 SS 151.247.44.9 162ms
+  - 德国 VMESS 82.153.62.44 162ms
+  - 德国 SS 82.153.62.54 163ms
+  - 德国 SS 82.153.62.18 163ms
+  - 法国 SS 178.92.58.36 163ms
+  - 澳大利亚 SS 158.173.18.9 164ms
+  - 其他 SS 193.29.139.168 164ms
+  - 其他 SS 193.29.139.212 164ms
+  - 澳大利亚 SS 158.173.18.209 165ms
+  - 德国 VMESS 82.153.62.44 165ms
+  - 英国 VLESS 57.129.132.223 165ms
+  - 荷兰 SS 193.29.139.147 165ms
+  - 英国 SS 141.98.101.178 166ms
+  - 法国 VLESS 145.223.68.58 166ms
+  - 法国 VLESS ov-france1.09vpn.com 166ms
+  - 瑞士 SS 82.153.233.9 168ms
+  - 瑞士 SS 82.153.233.63 168ms
+  - 瑞士 SS 186.190.215.171 168ms
+  - 瑞士 SS 186.190.215.177 168ms
+  - 瑞士 SS 186.190.215.207 168ms
+  - 西班牙 SS 108.181.121.170 168ms
+  - 瑞士 SS 186.190.215.25 169ms
+  - 瑞士 SS 178.94.213.18 169ms
+  - 瑞士 SS 186.190.215.60 169ms
+  - 瑞士 SS 79.127.184.118 169ms
+  - 瑞士 SS 23.166.88.65 169ms
+  - 瑞士 SS 23.166.88.63 169ms
+  - 瑞士 SS 23.166.88.147 169ms
+  - 瑞士 SS 82.153.233.81 170ms
+  - 其他 SS 103.36.91.32 170ms
+  - 法国 VLESS 152.228.162.19 171ms
+  - 瑞士 SS 79.127.184.75 172ms
+  - 捷克 SS 152.233.16.130 174ms
+  - 意大利 SS 202.50.253.63 175ms
+  - 意大利 VMESS 202.50.253.69 175ms
+  - '意大利 VMESS 202.50.253.69 175ms #2'
+  - 英国 SS 158.173.134.9 176ms
+  - 波兰 SS 178.95.224.9 176ms
+  - 瑞典 SS 151.247.88.9 176ms
+  - 瑞典 SS 45.159.13.9 176ms
+  - 其他 SS 188.191.111.29 177ms
+  - 意大利 SS 202.50.253.119 177ms
+  - 意大利 SS 202.50.253.90 177ms
+  - 瑞典 SS 151.247.88.27 177ms
+  - 意大利 SS 202.50.253.54 177ms
+  - 意大利 SS 202.50.253.36 177ms
+  - 波兰 SS 84.20.4.84 178ms
+  - 葡萄牙 SS 185.231.233.146 178ms
+  - 意大利 SS 202.50.253.18 178ms
+  - 意大利 SS 202.50.253.81 179ms
+  - 瑞典 SS 151.247.88.63 179ms
+  - 意大利 SS 202.50.253.45 179ms
+  - 意大利 SS 202.50.253.36 180ms
+  - 其他 HYSTERIA2 66.90.116.144 180ms
+  - 意大利 SS 202.50.253.101 181ms
+  - 瑞典 SS 138.199.55.243 182ms
+  - 其他 SS 5.188.181.201 182ms
+  - 意大利 SS 202.50.253.99 182ms
+  - 意大利 SS 202.50.253.27 182ms
+  - 瑞典 VLESS 138.124.86.230 183ms
+  - 意大利 SS 57.131.27.21 184ms
+  - 意大利 SS 202.50.253.72 185ms
+  - 其他 HYSTERIA2 91.211.27.231 187ms
+  - 巴西 VMESS 151.244.213.24 188ms
+  - 巴西 VMESS 151.244.213.6 188ms
+  - 巴西 VMESS 151.244.213.53 189ms
+  - 法国 VLESS 161.97.160.224 190ms
+  - 奥地利 SS 152.53.1.57 191ms
+  - 巴西 SS 151.244.213.27 191ms
+  - 意大利 SS 185.164.175.81 191ms
+  - 巴西 SS 151.244.213.54 191ms
+  - 巴西 VMESS 151.244.213.33 191ms
+  - 巴西 VMESS 151.244.213.51 191ms
+  - 巴西 SS 151.244.213.45 192ms
+  - 巴西 VMESS 151.244.213.6 192ms
+  - 巴西 VMESS 151.244.213.35 192ms
+  - 巴西 VMESS 151.244.213.42 192ms
+  - 巴西 VMESS 151.244.213.26 192ms
+  - 其他 TROJAN sclass-c2.catcat321.com 192ms
+  - '巴西 VMESS 151.244.213.35 192ms #2'
+  - 巴西 VMESS 151.244.213.33 192ms
+  - 巴西 VMESS 151.244.213.62 192ms
+  - 巴西 SS 151.244.213.9 193ms
+  - 巴西 VMESS 151.244.213.51 193ms
+  - 巴西 VMESS 151.244.213.26 193ms
+  - 巴西 VMESS 151.244.213.62 194ms
+  - 其他 HYSTERIA2 179.61.138.145 194ms
+  - 巴西 VMESS 151.244.213.42 194ms
+  - 巴西 VMESS 151.244.213.24 194ms
+  - 其他 HYSTERIA2 134.65.224.86 195ms
+  - 新加坡 VMESS 91.124.168.6 195ms
+  - 巴西 VMESS 151.244.213.53 195ms
+  - 其他 SS 130.49.189.158 196ms
+  - 其他 HYSTERIA2 91.211.27.231 196ms
+  - 韩国 VMESS 217.142.138.61 196ms
+  - 荷兰 SS 178.83.185.156 198ms
+  - 新加坡 SS 149.88.106.74 198ms
+  - 其他 HYSTERIA2 134.65.224.86 198ms
+  - 以色列 SS 79.176.255.9 199ms
+  - 以色列 SS 79.176.255.18 200ms
+  - 德国 VLESS 103.27.157.212 200ms
+  - 其他 VLESS 132.243.65.220 200ms
+  - 新加坡 SS 158.173.142.9 201ms
+  - 新加坡 VMESS 91.124.168.6 203ms
+  - 其他 VLESS 132.243.65.76 203ms
+  - 荷兰 VLESS 152.70.58.201 203ms
+  - 新加坡 VMESS 149.88.23.202 203ms
+  - 其他 HYSTERIA2 66.90.116.144 204ms
+  - 新加坡 SS 91.124.168.9 204ms
+  - 新加坡 SS 149.88.107.74 205ms
+  - 荷兰 SS 82.38.31.178 207ms
+  - 其他 VLESS 132.243.65.36 207ms
+  - 新加坡 VMESS 149.88.23.207 207ms
+  - 新加坡 SS 149.88.107.47 210ms
+  - 其他 HYSTERIA2 179.61.138.145 211ms
+  - 马来西亚 SS 152.233.3.33 211ms
+  - 荷兰 SS 82.38.31.46 214ms
+  - 荷兰 SS 82.38.31.181 214ms
+  - 荷兰 SS 82.38.31.216 214ms
+  - 荷兰 SS 82.38.31.202 214ms
+  - 荷兰 SS 82.38.31.189 214ms
+  - 荷兰 SS 82.38.31.214 214ms
+  - 荷兰 SS 82.38.31.200 214ms
+  - 其他 SS 82.38.31.176 214ms
+  - 其他 VMESS 47.250.135.244 214ms
+  - 荷兰 SS 82.38.31.207 215ms
+  - 荷兰 SS 82.38.31.184 215ms
+  - 荷兰 SS 82.38.31.194 215ms
+  - 荷兰 SS 82.38.31.217 215ms
+  - 荷兰 SS 82.38.31.190 215ms
+  - 荷兰 SS 82.38.31.193 215ms
+  - 荷兰 SS 82.38.31.203 216ms
+  - 荷兰 SS 82.38.31.213 216ms
+  - 荷兰 SS 82.38.31.186 216ms
+  - 荷兰 SS 82.38.31.49 216ms
+  - 荷兰 SS 82.38.31.191 216ms
+  - 荷兰 SS 82.38.31.210 216ms
+  - 荷兰 SS 82.38.31.35 217ms
+  - 荷兰 SS 82.38.31.48 217ms
+  - 荷兰 SS 82.38.31.179 217ms
+  - 荷兰 SS 82.38.31.199 217ms
+  - 荷兰 SS 82.38.31.185 217ms
+  - 荷兰 SS 82.38.31.156 217ms
+  - 荷兰 SS 82.38.31.192 218ms
+  - 荷兰 SS 82.38.31.195 218ms
+  - 荷兰 SS 82.38.31.215 218ms
+  - 荷兰 SS 82.38.31.39 218ms
+  - 荷兰 SS 82.38.31.212 219ms
+  - 荷兰 SS 82.38.31.206 219ms
+  - 荷兰 SS 82.38.31.47 219ms
+  - 荷兰 SS 82.38.31.187 221ms
+  - 荷兰 SS 82.38.31.201 222ms
+  - 荷兰 SS 82.38.31.180 222ms
+  - 荷兰 SS 82.38.31.208 222ms
+  - 荷兰 SS 82.38.31.162 223ms
+  - 荷兰 SS 82.38.31.198 226ms
+  - 荷兰 SS 82.38.31.211 229ms
+  - 其他 SS 45.133.192.254 231ms
+  - 荷兰 SS 82.38.31.182 231ms
+  - 荷兰 SS 82.38.31.183 237ms
+  - 越南 VLESS 150.95.109.109 241ms
+  - 荷兰 SS 82.38.31.205 241ms
+  - 泰国 VLESS aisplay.ais.co.th 256ms
+  - 其他 VMESS 156.245.232.239 257ms
+  - 新加坡 VLESS 172.64.150.17 261ms
+  - 俄罗斯 SS 31.77.143.194 263ms
+  - 加拿大 SS 51.222.12.127 275ms
+  - 阿联酋 VLESS uae.unixzone.us 275ms
+  - 阿联酋 VLESS 84.235.244.108 279ms
+  - 其他 VMESS 38.107.234.57 283ms
+  - 荷兰 SS 82.38.31.204 286ms
+  - 南非 SS 102.37.156.224 295ms
+  - 阿联酋 VLESS 95.174.68.188 297ms
+  - 日本 SS 8.216.15.30 322ms
+  - 加拿大 VLESS 130.12.242.106 327ms
+  - 日本 SS 8.209.249.190 329ms
+  - 日本 SS 8.209.221.90 335ms
+  - 越南 SS 123.31.38.177 336ms
+  - 日本 SS 8.216.16.102 345ms
+  - 新加坡 VLESS www.hltv.org 345ms
+  - 日本 SS 47.74.18.249 348ms
+  - 俄罗斯 VLESS austria3.tofreedom.ru 360ms
+  - 其他 HYSTERIA2 31.56.184.37 375ms
+  - 其他 HYSTERIA2 31.56.184.37 394ms
+  - 日本 SS 8.216.14.94 549ms
+  - 美国 VMESS hs.tkgcloud.cn 588ms
+  - 日本 SS 47.74.17.125 942ms
+  - 日本 SS 8.209.245.25 944ms
+  - 美国 VMESS hs.tkgcloud.cn 1021ms
+  - 日本 VLESS 172.67.156.147 1264ms
+  - 日本 SS 8.216.6.223 1801ms
+- name: 📍 荷兰
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 荷兰 SS 108.181.122.170 151ms
+  - 荷兰 SS 217.217.212.54 157ms
+  - 荷兰 SS 217.217.212.36 158ms
+  - 荷兰 SS 89.222.112.197 159ms
+  - 荷兰 SS 193.29.139.234 159ms
+  - 荷兰 SS 193.29.139.198 160ms
+  - 荷兰 SS 193.29.139.223 160ms
+  - 荷兰 SS 193.29.139.235 161ms
+  - 荷兰 VLESS 163.172.214.188 161ms
+  - 荷兰 SS 193.29.139.147 165ms
+  - 荷兰 SS 178.83.185.156 198ms
+  - 荷兰 VLESS 152.70.58.201 203ms
+  - 荷兰 SS 82.38.31.178 207ms
+  - 荷兰 SS 82.38.31.46 214ms
+  - 荷兰 SS 82.38.31.181 214ms
+  - 荷兰 SS 82.38.31.216 214ms
+  - 荷兰 SS 82.38.31.202 214ms
+  - 荷兰 SS 82.38.31.189 214ms
+  - 荷兰 SS 82.38.31.214 214ms
+  - 荷兰 SS 82.38.31.200 214ms
+  - 荷兰 SS 82.38.31.207 215ms
+  - 荷兰 SS 82.38.31.184 215ms
+  - 荷兰 SS 82.38.31.194 215ms
+  - 荷兰 SS 82.38.31.217 215ms
+  - 荷兰 SS 82.38.31.190 215ms
+  - 荷兰 SS 82.38.31.193 215ms
+  - 荷兰 SS 82.38.31.203 216ms
+  - 荷兰 SS 82.38.31.213 216ms
+  - 荷兰 SS 82.38.31.186 216ms
+  - 荷兰 SS 82.38.31.49 216ms
+  - 荷兰 SS 82.38.31.191 216ms
+  - 荷兰 SS 82.38.31.210 216ms
+  - 荷兰 SS 82.38.31.35 217ms
+  - 荷兰 SS 82.38.31.48 217ms
+  - 荷兰 SS 82.38.31.179 217ms
+  - 荷兰 SS 82.38.31.199 217ms
+  - 荷兰 SS 82.38.31.185 217ms
+  - 荷兰 SS 82.38.31.156 217ms
+  - 荷兰 SS 82.38.31.192 218ms
+  - 荷兰 SS 82.38.31.195 218ms
+  - 荷兰 SS 82.38.31.215 218ms
+  - 荷兰 SS 82.38.31.39 218ms
+  - 荷兰 SS 82.38.31.212 219ms
+  - 荷兰 SS 82.38.31.206 219ms
+  - 荷兰 SS 82.38.31.47 219ms
+  - 荷兰 SS 82.38.31.187 221ms
+  - 荷兰 SS 82.38.31.201 222ms
+  - 荷兰 SS 82.38.31.180 222ms
+  - 荷兰 SS 82.38.31.208 222ms
+  - 荷兰 SS 82.38.31.162 223ms
+  - 荷兰 SS 82.38.31.198 226ms
+  - 荷兰 SS 82.38.31.211 229ms
+  - 荷兰 SS 82.38.31.182 231ms
+  - 荷兰 SS 82.38.31.183 237ms
+  - 荷兰 SS 82.38.31.205 241ms
+  - 荷兰 SS 82.38.31.204 286ms
+- name: 📍 其他
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 其他 VMESS 129.146.77.248 54ms
+  - 其他 SS 137.184.174.93 78ms
+  - 其他 SS 15.204.246.108 81ms
+  - 其他 SS 51.79.64.198 88ms
+  - 其他 VMESS 168.138.43.75 124ms
+  - 其他 HYSTERIA2 50.7.38.243 152ms
+  - 其他 HYSTERIA2 50.7.38.243 153ms
+  - 其他 SS 109.201.152.181 157ms
+  - 其他 SS 158.173.197.18 158ms
+  - 其他 SS 158.173.199.9 158ms
+  - 其他 SS 193.29.139.234 158ms
+  - 其他 SS 95.134.118.18 160ms
+  - 其他 SS 158.173.196.73 160ms
+  - 其他 SS 158.173.196.82 161ms
+  - 其他 SS 146.70.61.37 161ms
+  - 其他 SS 193.29.139.168 164ms
+  - 其他 SS 193.29.139.212 164ms
+  - 其他 SS 103.36.91.32 170ms
+  - 其他 SS 188.191.111.29 177ms
+  - 其他 HYSTERIA2 66.90.116.144 180ms
+  - 其他 SS 5.188.181.201 182ms
+  - 其他 HYSTERIA2 91.211.27.231 187ms
+  - 其他 TROJAN sclass-c2.catcat321.com 192ms
+  - 其他 HYSTERIA2 179.61.138.145 194ms
+  - 其他 HYSTERIA2 134.65.224.86 195ms
+  - 其他 SS 130.49.189.158 196ms
+  - 其他 HYSTERIA2 91.211.27.231 196ms
+  - 其他 HYSTERIA2 134.65.224.86 198ms
+  - 其他 VLESS 132.243.65.220 200ms
+  - 其他 VLESS 132.243.65.76 203ms
+  - 其他 HYSTERIA2 66.90.116.144 204ms
+  - 其他 VLESS 132.243.65.36 207ms
+  - 其他 HYSTERIA2 179.61.138.145 211ms
+  - 其他 SS 82.38.31.176 214ms
+  - 其他 VMESS 47.250.135.244 214ms
+  - 其他 SS 45.133.192.254 231ms
+  - 其他 VMESS 156.245.232.239 257ms
+  - 其他 VMESS 38.107.234.57 283ms
+  - 其他 HYSTERIA2 31.56.184.37 375ms
+  - 其他 HYSTERIA2 31.56.184.37 394ms
+- name: 📍 美国
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 美国 VMESS 84.17.41.2 14ms
+  - 美国 SS 158.173.4.9 38ms
+  - 美国 VMESS 169.197.142.22 47ms
+  - 美国 SS 173.244.56.6 53ms
+  - 美国 SS 173.244.56.9 53ms
+  - 美国 VMESS 188.208.49.15 54ms
+  - 美国 SS 176.116.32.9 55ms
+  - 美国 VMESS 188.208.49.15 55ms
+  - 美国 SS 188.208.49.18 55ms
+  - 美国 VMESS 129.146.143.80 56ms
+  - 美国 VMESS 188.208.49.6 57ms
+  - 美国 SS 216.106.176.112 67ms
+  - 美国 SS 38.99.82.25 80ms
+  - 美国 VMESS 67.220.85.46 80ms
+  - 美国 SS 67.220.74.31 84ms
+  - 美国 VMESS 38.91.107.49 84ms
+  - 美国 SS 216.122.186.45 85ms
+  - 美国 HYSTERIA2 209.50.228.248 85ms
+  - 美国 SS 15.204.247.244 85ms
+  - 美国 VMESS 38.110.1.246 85ms
+  - 美国 HYSTERIA2 209.50.228.248 90ms
+  - 美国 VLESS 47.253.226.114 107ms
+  - 美国 VMESS hs.tkgcloud.cn 588ms
+  - 美国 VMESS hs.tkgcloud.cn 1021ms
+- name: 📍 巴西
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 巴西 VMESS 151.244.213.24 188ms
+  - 巴西 VMESS 151.244.213.6 188ms
+  - 巴西 VMESS 151.244.213.53 189ms
+  - 巴西 SS 151.244.213.27 191ms
+  - 巴西 SS 151.244.213.54 191ms
+  - 巴西 VMESS 151.244.213.33 191ms
+  - 巴西 VMESS 151.244.213.51 191ms
+  - 巴西 SS 151.244.213.45 192ms
+  - 巴西 VMESS 151.244.213.6 192ms
+  - 巴西 VMESS 151.244.213.35 192ms
+  - 巴西 VMESS 151.244.213.42 192ms
+  - 巴西 VMESS 151.244.213.26 192ms
+  - '巴西 VMESS 151.244.213.35 192ms #2'
+  - 巴西 VMESS 151.244.213.33 192ms
+  - 巴西 VMESS 151.244.213.62 192ms
+  - 巴西 SS 151.244.213.9 193ms
+  - 巴西 VMESS 151.244.213.51 193ms
+  - 巴西 VMESS 151.244.213.26 193ms
+  - 巴西 VMESS 151.244.213.62 194ms
+  - 巴西 VMESS 151.244.213.42 194ms
+  - 巴西 VMESS 151.244.213.24 194ms
+  - 巴西 VMESS 151.244.213.53 195ms
+- name: 📍 德国
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 德国 SS 64.204.147.81 152ms
+  - 德国 VMESS 64.204.147.89 152ms
+  - 德国 SS 64.204.147.135 153ms
+  - 德国 VMESS 64.204.147.53 153ms
+  - 德国 SS 64.204.147.180 155ms
+  - 德国 VMESS 64.204.147.161 155ms
+  - 德国 VMESS 64.204.147.89 155ms
+  - 德国 VMESS 64.204.147.53 155ms
+  - '德国 VMESS 64.204.147.161 155ms #2'
+  - 德国 VMESS 64.204.147.69 155ms
+  - 德国 VMESS 64.204.147.251 157ms
+  - 德国 VMESS 64.204.147.69 157ms
+  - 德国 SS 95.177.109.35 162ms
+  - 德国 SS 82.153.62.99 162ms
+  - 德国 SS 82.153.62.145 162ms
+  - 德国 VMESS 82.153.62.44 162ms
+  - 德国 SS 82.153.62.54 163ms
+  - 德国 SS 82.153.62.18 163ms
+  - 德国 VMESS 82.153.62.44 165ms
+  - 德国 VLESS 103.27.157.212 200ms
+- name: 📍 日本
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 日本 VMESS 172.111.146.64 113ms
+  - 日本 VLESS 172.111.146.64 116ms
+  - 日本 SS 8.216.18.170 127ms
+  - 日本 SS 8.216.6.19 130ms
+  - 日本 SS 8.216.17.189 130ms
+  - 日本 SS 8.211.174.60 131ms
+  - 日本 SS 8.216.18.189 131ms
+  - 日本 SS 8.216.9.151 135ms
+  - 日本 SS 8.211.130.59 135ms
+  - 日本 SS 8.216.15.30 322ms
+  - 日本 SS 8.209.249.190 329ms
+  - 日本 SS 8.209.221.90 335ms
+  - 日本 SS 8.216.16.102 345ms
+  - 日本 SS 47.74.18.249 348ms
+  - 日本 SS 8.216.14.94 549ms
+  - 日本 SS 47.74.17.125 942ms
+  - 日本 SS 8.209.245.25 944ms
+  - 日本 VLESS 172.67.156.147 1264ms
+  - 日本 SS 8.216.6.223 1801ms
+- name: 📍 英国
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 英国 SS 66.163.117.245 141ms
+  - 英国 SS 142.202.51.22 141ms
+  - 英国 VMESS 38.114.120.97 141ms
+  - 英国 SS 172.99.190.13 142ms
+  - 英国 SS 149.7.16.66 142ms
+  - 英国 SS 185.176.206.9 142ms
+  - 英国 SS 38.114.120.97 142ms
+  - 英国 SS 149.7.16.30 143ms
+  - 英国 SS 172.99.190.149 143ms
+  - 英国 SS 172.99.190.64 143ms
+  - 英国 SS 38.114.120.191 144ms
+  - 英国 SS 38.114.120.221 144ms
+  - 英国 VMESS 38.114.120.97 144ms
+  - 英国 SS 198.244.202.215 157ms
+  - 英国 VLESS 57.129.131.200 158ms
+  - 英国 VLESS 57.129.132.223 165ms
+  - 英国 SS 141.98.101.178 166ms
+  - 英国 SS 158.173.134.9 176ms
+- name: 📍 意大利
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 意大利 SS 202.50.253.63 175ms
+  - 意大利 VMESS 202.50.253.69 175ms
+  - '意大利 VMESS 202.50.253.69 175ms #2'
+  - 意大利 SS 202.50.253.119 177ms
+  - 意大利 SS 202.50.253.90 177ms
+  - 意大利 SS 202.50.253.54 177ms
+  - 意大利 SS 202.50.253.36 177ms
+  - 意大利 SS 202.50.253.18 178ms
+  - 意大利 SS 202.50.253.81 179ms
+  - 意大利 SS 202.50.253.45 179ms
+  - 意大利 SS 202.50.253.36 180ms
+  - 意大利 SS 202.50.253.101 181ms
+  - 意大利 SS 202.50.253.99 182ms
+  - 意大利 SS 202.50.253.27 182ms
+  - 意大利 SS 57.131.27.21 184ms
+  - 意大利 SS 202.50.253.72 185ms
+  - 意大利 SS 185.164.175.81 191ms
+- name: 📍 法国
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 法国 VLESS 62.210.24.143 153ms
+  - 法国 SS 167.17.64.175 155ms
+  - 法国 SS 167.17.64.87 156ms
+  - 法国 SS 172.99.189.142 156ms
+  - 法国 SS 38.109.228.162 158ms
+  - 法国 SS 167.17.64.27 159ms
+  - 法国 VLESS ov-france1.09vpn.com 160ms
+  - 法国 SS 38.109.228.144 160ms
+  - 法国 SS 38.109.228.110 160ms
+  - 法国 SS 23.162.152.22 161ms
+  - 法国 SS 38.109.228.210 162ms
+  - 法国 SS 167.17.64.22 162ms
+  - 法国 SS 178.92.58.36 163ms
+  - 法国 VLESS 145.223.68.58 166ms
+  - 法国 VLESS ov-france1.09vpn.com 166ms
+  - 法国 VLESS 152.228.162.19 171ms
+  - 法国 VLESS 161.97.160.224 190ms
+- name: 📍 瑞士
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 瑞士 SS 82.153.233.9 168ms
+  - 瑞士 SS 82.153.233.63 168ms
+  - 瑞士 SS 186.190.215.171 168ms
+  - 瑞士 SS 186.190.215.177 168ms
+  - 瑞士 SS 186.190.215.207 168ms
+  - 瑞士 SS 186.190.215.25 169ms
+  - 瑞士 SS 178.94.213.18 169ms
+  - 瑞士 SS 186.190.215.60 169ms
+  - 瑞士 SS 79.127.184.118 169ms
+  - 瑞士 SS 23.166.88.65 169ms
+  - 瑞士 SS 23.166.88.63 169ms
+  - 瑞士 SS 23.166.88.147 169ms
+  - 瑞士 SS 82.153.233.81 170ms
+  - 瑞士 SS 79.127.184.75 172ms
+- name: 📍 加拿大
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 加拿大 VMESS 134.195.196.211 59ms
+  - 加拿大 SS 178.93.212.153 60ms
+  - 加拿大 SS 178.93.212.72 60ms
+  - 加拿大 VMESS 23.162.200.198 60ms
+  - 加拿大 SS 178.93.212.18 61ms
+  - 加拿大 SS 178.93.212.198 61ms
+  - 加拿大 SS 178.93.212.63 62ms
+  - 加拿大 SS 178.93.212.36 62ms
+  - 加拿大 SS 178.93.212.27 62ms
+  - 加拿大 SS 178.93.212.117 63ms
+  - 加拿大 VLESS 209.200.246.148 88ms
+  - 加拿大 SS 51.222.12.127 275ms
+  - 加拿大 VLESS 130.12.242.106 327ms
+- name: 📍 新加坡
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 新加坡 VLESS 104.18.37.154 55ms
+  - 新加坡 VLESS 162.159.153.209 78ms
+  - 新加坡 VMESS 91.124.168.6 195ms
+  - 新加坡 SS 149.88.106.74 198ms
+  - 新加坡 SS 158.173.142.9 201ms
+  - 新加坡 VMESS 91.124.168.6 203ms
+  - 新加坡 VMESS 149.88.23.202 203ms
+  - 新加坡 SS 91.124.168.9 204ms
+  - 新加坡 SS 149.88.107.74 205ms
+  - 新加坡 VMESS 149.88.23.207 207ms
+  - 新加坡 SS 149.88.107.47 210ms
+  - 新加坡 VLESS 172.64.150.17 261ms
+  - 新加坡 VLESS www.hltv.org 345ms
+- name: 📍 西班牙
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 西班牙 SS 93.177.115.72 150ms
+  - 西班牙 SS 93.177.115.63 150ms
+  - 西班牙 SS 93.177.115.45 150ms
+  - 西班牙 SS 93.177.115.18 150ms
+  - 西班牙 SS 93.177.115.99 151ms
+  - 西班牙 SS 93.177.115.81 151ms
+  - 西班牙 SS 93.177.115.9 154ms
+  - 西班牙 VLESS es1.efv.me 159ms
+  - 西班牙 SS 108.181.121.170 168ms
+- name: 📍 瑞典
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 瑞典 SS 151.247.88.9 176ms
+  - 瑞典 SS 45.159.13.9 176ms
+  - 瑞典 SS 151.247.88.27 177ms
+  - 瑞典 SS 151.247.88.63 179ms
+  - 瑞典 SS 138.199.55.243 182ms
+  - 瑞典 VLESS 138.124.86.230 183ms
+- name: 📍 以色列
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 以色列 VLESS 185.95.231.156 66ms
+  - 以色列 SS 79.176.255.9 199ms
+  - 以色列 SS 79.176.255.18 200ms
+- name: 📍 墨西哥
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 墨西哥 VMESS 151.242.20.26 74ms
+  - 墨西哥 VMESS 151.242.20.26 77ms
+  - 墨西哥 SS 151.242.20.27 79ms
+- name: 📍 阿联酋
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 阿联酋 VLESS uae.unixzone.us 275ms
+  - 阿联酋 VLESS 84.235.244.108 279ms
+  - 阿联酋 VLESS 95.174.68.188 297ms
+- name: 📍 俄罗斯
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 俄罗斯 SS 31.77.143.194 263ms
+  - 俄罗斯 VLESS austria3.tofreedom.ru 360ms
+- name: 📍 波兰
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 波兰 SS 178.95.224.9 176ms
+  - 波兰 SS 84.20.4.84 178ms
+- name: 📍 澳大利亚
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 澳大利亚 SS 158.173.18.9 164ms
+  - 澳大利亚 SS 158.173.18.209 165ms
+- name: 📍 越南
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 越南 VLESS 150.95.109.109 241ms
+  - 越南 SS 123.31.38.177 336ms
+- name: 📍 韩国
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 韩国 VLESS 152.69.226.63 131ms
+  - 韩国 VMESS 217.142.138.61 196ms
+- name: 📍 南非
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 南非 SS 102.37.156.224 295ms
+- name: 📍 印尼
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 印尼 VLESS quasarzone.com 129ms
+- name: 📍 奥地利
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 奥地利 SS 152.53.1.57 191ms
+- name: 📍 捷克
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 捷克 SS 152.233.16.130 174ms
+- name: 📍 新西兰
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 新西兰 SS 151.241.36.9 145ms
+- name: 📍 泰国
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 泰国 VLESS aisplay.ais.co.th 256ms
+- name: 📍 葡萄牙
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 葡萄牙 SS 185.231.233.146 178ms
+- name: 📍 香港
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 香港 SS 151.247.44.9 162ms
+- name: 📍 马来西亚
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 马来西亚 SS 152.233.3.33 211ms
+- name: 🎯 全节点
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - 美国 VMESS 84.17.41.2 14ms
+  - 美国 SS 158.173.4.9 38ms
+  - 美国 VMESS 169.197.142.22 47ms
+  - 美国 SS 173.244.56.6 53ms
+  - 美国 SS 173.244.56.9 53ms
+  - 美国 VMESS 188.208.49.15 54ms
+  - 其他 VMESS 129.146.77.248 54ms
+  - 美国 SS 176.116.32.9 55ms
+  - 美国 VMESS 188.208.49.15 55ms
+  - 美国 SS 188.208.49.18 55ms
+  - 新加坡 VLESS 104.18.37.154 55ms
+  - 美国 VMESS 129.146.143.80 56ms
+  - 美国 VMESS 188.208.49.6 57ms
+  - 加拿大 VMESS 134.195.196.211 59ms
+  - 加拿大 SS 178.93.212.153 60ms
+  - 加拿大 SS 178.93.212.72 60ms
+  - 加拿大 VMESS 23.162.200.198 60ms
+  - 加拿大 SS 178.93.212.18 61ms
+  - 加拿大 SS 178.93.212.198 61ms
+  - 加拿大 SS 178.93.212.63 62ms
+  - 加拿大 SS 178.93.212.36 62ms
+  - 加拿大 SS 178.93.212.27 62ms
+  - 加拿大 SS 178.93.212.117 63ms
+  - 以色列 VLESS 185.95.231.156 66ms
+  - 美国 SS 216.106.176.112 67ms
+  - 墨西哥 VMESS 151.242.20.26 74ms
+  - 墨西哥 VMESS 151.242.20.26 77ms
+  - 新加坡 VLESS 162.159.153.209 78ms
+  - 其他 SS 137.184.174.93 78ms
+  - 墨西哥 SS 151.242.20.27 79ms
+  - 美国 SS 38.99.82.25 80ms
+  - 美国 VMESS 67.220.85.46 80ms
+  - 其他 SS 15.204.246.108 81ms
+  - 美国 SS 67.220.74.31 84ms
+  - 美国 VMESS 38.91.107.49 84ms
+  - 美国 SS 216.122.186.45 85ms
+  - 美国 HYSTERIA2 209.50.228.248 85ms
+  - 美国 SS 15.204.247.244 85ms
+  - 美国 VMESS 38.110.1.246 85ms
+  - 加拿大 VLESS 209.200.246.148 88ms
+  - 其他 SS 51.79.64.198 88ms
+  - 美国 HYSTERIA2 209.50.228.248 90ms
+  - 美国 VLESS 47.253.226.114 107ms
+  - 日本 VMESS 172.111.146.64 113ms
+  - 日本 VLESS 172.111.146.64 116ms
+  - 其他 VMESS 168.138.43.75 124ms
+  - 日本 SS 8.216.18.170 127ms
+  - 印尼 VLESS quasarzone.com 129ms
+  - 日本 SS 8.216.6.19 130ms
+  - 日本 SS 8.216.17.189 130ms
+  - 韩国 VLESS 152.69.226.63 131ms
+  - 日本 SS 8.211.174.60 131ms
+  - 日本 SS 8.216.18.189 131ms
+  - 日本 SS 8.216.9.151 135ms
+  - 日本 SS 8.211.130.59 135ms
+  - 英国 SS 66.163.117.245 141ms
+  - 英国 SS 142.202.51.22 141ms
+  - 英国 VMESS 38.114.120.97 141ms
+  - 英国 SS 172.99.190.13 142ms
+  - 英国 SS 149.7.16.66 142ms
+  - 英国 SS 185.176.206.9 142ms
+  - 英国 SS 38.114.120.97 142ms
+  - 英国 SS 149.7.16.30 143ms
+  - 英国 SS 172.99.190.149 143ms
+  - 英国 SS 172.99.190.64 143ms
+  - 英国 SS 38.114.120.191 144ms
+  - 英国 SS 38.114.120.221 144ms
+  - 英国 VMESS 38.114.120.97 144ms
+  - 新西兰 SS 151.241.36.9 145ms
+  - 西班牙 SS 93.177.115.72 150ms
+  - 西班牙 SS 93.177.115.63 150ms
+  - 西班牙 SS 93.177.115.45 150ms
+  - 西班牙 SS 93.177.115.18 150ms
+  - 西班牙 SS 93.177.115.99 151ms
+  - 西班牙 SS 93.177.115.81 151ms
+  - 荷兰 SS 108.181.122.170 151ms
+  - 德国 SS 64.204.147.81 152ms
+  - 其他 HYSTERIA2 50.7.38.243 152ms
+  - 德国 VMESS 64.204.147.89 152ms
+  - 其他 HYSTERIA2 50.7.38.243 153ms
+  - 德国 SS 64.204.147.135 153ms
+  - 德国 VMESS 64.204.147.53 153ms
+  - 法国 VLESS 62.210.24.143 153ms
+  - 西班牙 SS 93.177.115.9 154ms
+  - 德国 SS 64.204.147.180 155ms
+  - 法国 SS 167.17.64.175 155ms
+  - 德国 VMESS 64.204.147.161 155ms
+  - 德国 VMESS 64.204.147.89 155ms
+  - 德国 VMESS 64.204.147.53 155ms
+  - '德国 VMESS 64.204.147.161 155ms #2'
+  - 德国 VMESS 64.204.147.69 155ms
+  - 法国 SS 167.17.64.87 156ms
+  - 法国 SS 172.99.189.142 156ms
+  - 英国 SS 198.244.202.215 157ms
+  - 荷兰 SS 217.217.212.54 157ms
+  - 德国 VMESS 64.204.147.251 157ms
+  - 德国 VMESS 64.204.147.69 157ms
+  - 其他 SS 109.201.152.181 157ms
+  - 英国 VLESS 57.129.131.200 158ms
+  - 其他 SS 158.173.197.18 158ms
+  - 法国 SS 38.109.228.162 158ms
+  - 其他 SS 158.173.199.9 158ms
+  - 荷兰 SS 217.217.212.36 158ms
+  - 其他 SS 193.29.139.234 158ms
+  - 法国 SS 167.17.64.27 159ms
+  - 荷兰 SS 89.222.112.197 159ms
+  - 西班牙 VLESS es1.efv.me 159ms
+  - 荷兰 SS 193.29.139.234 159ms
+  - 法国 VLESS ov-france1.09vpn.com 160ms
+  - 法国 SS 38.109.228.144 160ms
+  - 法国 SS 38.109.228.110 160ms
+  - 其他 SS 95.134.118.18 160ms
+  - 其他 SS 158.173.196.73 160ms
+  - 荷兰 SS 193.29.139.198 160ms
+  - 荷兰 SS 193.29.139.223 160ms
+  - 法国 SS 23.162.152.22 161ms
+  - 其他 SS 158.173.196.82 161ms
+  - 荷兰 SS 193.29.139.235 161ms
+  - 荷兰 VLESS 163.172.214.188 161ms
+  - 其他 SS 146.70.61.37 161ms
+  - 德国 SS 95.177.109.35 162ms
+  - 德国 SS 82.153.62.99 162ms
+  - 德国 SS 82.153.62.145 162ms
+  - 法国 SS 38.109.228.210 162ms
+  - 法国 SS 167.17.64.22 162ms
+  - 香港 SS 151.247.44.9 162ms
+  - 德国 VMESS 82.153.62.44 162ms
+  - 德国 SS 82.153.62.54 163ms
+  - 德国 SS 82.153.62.18 163ms
+  - 法国 SS 178.92.58.36 163ms
+  - 澳大利亚 SS 158.173.18.9 164ms
+  - 其他 SS 193.29.139.168 164ms
+  - 其他 SS 193.29.139.212 164ms
+  - 澳大利亚 SS 158.173.18.209 165ms
+  - 德国 VMESS 82.153.62.44 165ms
+  - 英国 VLESS 57.129.132.223 165ms
+  - 荷兰 SS 193.29.139.147 165ms
+  - 英国 SS 141.98.101.178 166ms
+  - 法国 VLESS 145.223.68.58 166ms
+  - 法国 VLESS ov-france1.09vpn.com 166ms
+  - 瑞士 SS 82.153.233.9 168ms
+  - 瑞士 SS 82.153.233.63 168ms
+  - 瑞士 SS 186.190.215.171 168ms
+  - 瑞士 SS 186.190.215.177 168ms
+  - 瑞士 SS 186.190.215.207 168ms
+  - 西班牙 SS 108.181.121.170 168ms
+  - 瑞士 SS 186.190.215.25 169ms
+  - 瑞士 SS 178.94.213.18 169ms
+  - 瑞士 SS 186.190.215.60 169ms
+  - 瑞士 SS 79.127.184.118 169ms
+  - 瑞士 SS 23.166.88.65 169ms
+  - 瑞士 SS 23.166.88.63 169ms
+  - 瑞士 SS 23.166.88.147 169ms
+  - 瑞士 SS 82.153.233.81 170ms
+  - 其他 SS 103.36.91.32 170ms
+  - 法国 VLESS 152.228.162.19 171ms
+  - 瑞士 SS 79.127.184.75 172ms
+  - 捷克 SS 152.233.16.130 174ms
+  - 意大利 SS 202.50.253.63 175ms
+  - 意大利 VMESS 202.50.253.69 175ms
+  - '意大利 VMESS 202.50.253.69 175ms #2'
+  - 英国 SS 158.173.134.9 176ms
+  - 波兰 SS 178.95.224.9 176ms
+  - 瑞典 SS 151.247.88.9 176ms
+  - 瑞典 SS 45.159.13.9 176ms
+  - 其他 SS 188.191.111.29 177ms
+  - 意大利 SS 202.50.253.119 177ms
+  - 意大利 SS 202.50.253.90 177ms
+  - 瑞典 SS 151.247.88.27 177ms
+  - 意大利 SS 202.50.253.54 177ms
+  - 意大利 SS 202.50.253.36 177ms
+  - 波兰 SS 84.20.4.84 178ms
+  - 葡萄牙 SS 185.231.233.146 178ms
+  - 意大利 SS 202.50.253.18 178ms
+  - 意大利 SS 202.50.253.81 179ms
+  - 瑞典 SS 151.247.88.63 179ms
+  - 意大利 SS 202.50.253.45 179ms
+  - 意大利 SS 202.50.253.36 180ms
+  - 其他 HYSTERIA2 66.90.116.144 180ms
+  - 意大利 SS 202.50.253.101 181ms
+  - 瑞典 SS 138.199.55.243 182ms
+  - 其他 SS 5.188.181.201 182ms
+  - 意大利 SS 202.50.253.99 182ms
+  - 意大利 SS 202.50.253.27 182ms
+  - 瑞典 VLESS 138.124.86.230 183ms
+  - 意大利 SS 57.131.27.21 184ms
+  - 意大利 SS 202.50.253.72 185ms
+  - 其他 HYSTERIA2 91.211.27.231 187ms
+  - 巴西 VMESS 151.244.213.24 188ms
+  - 巴西 VMESS 151.244.213.6 188ms
+  - 巴西 VMESS 151.244.213.53 189ms
+  - 法国 VLESS 161.97.160.224 190ms
+  - 奥地利 SS 152.53.1.57 191ms
+  - 巴西 SS 151.244.213.27 191ms
+  - 意大利 SS 185.164.175.81 191ms
+  - 巴西 SS 151.244.213.54 191ms
+  - 巴西 VMESS 151.244.213.33 191ms
+  - 巴西 VMESS 151.244.213.51 191ms
+  - 巴西 SS 151.244.213.45 192ms
+  - 巴西 VMESS 151.244.213.6 192ms
+  - 巴西 VMESS 151.244.213.35 192ms
+  - 巴西 VMESS 151.244.213.42 192ms
+  - 巴西 VMESS 151.244.213.26 192ms
+  - 其他 TROJAN sclass-c2.catcat321.com 192ms
+  - '巴西 VMESS 151.244.213.35 192ms #2'
+  - 巴西 VMESS 151.244.213.33 192ms
+  - 巴西 VMESS 151.244.213.62 192ms
+  - 巴西 SS 151.244.213.9 193ms
+  - 巴西 VMESS 151.244.213.51 193ms
+  - 巴西 VMESS 151.244.213.26 193ms
+  - 巴西 VMESS 151.244.213.62 194ms
+  - 其他 HYSTERIA2 179.61.138.145 194ms
+  - 巴西 VMESS 151.244.213.42 194ms
+  - 巴西 VMESS 151.244.213.24 194ms
+  - 其他 HYSTERIA2 134.65.224.86 195ms
+  - 新加坡 VMESS 91.124.168.6 195ms
+  - 巴西 VMESS 151.244.213.53 195ms
+  - 其他 SS 130.49.189.158 196ms
+  - 其他 HYSTERIA2 91.211.27.231 196ms
+  - 韩国 VMESS 217.142.138.61 196ms
+  - 荷兰 SS 178.83.185.156 198ms
+  - 新加坡 SS 149.88.106.74 198ms
+  - 其他 HYSTERIA2 134.65.224.86 198ms
+  - 以色列 SS 79.176.255.9 199ms
+  - 以色列 SS 79.176.255.18 200ms
+  - 德国 VLESS 103.27.157.212 200ms
+  - 其他 VLESS 132.243.65.220 200ms
+  - 新加坡 SS 158.173.142.9 201ms
+  - 新加坡 VMESS 91.124.168.6 203ms
+  - 其他 VLESS 132.243.65.76 203ms
+  - 荷兰 VLESS 152.70.58.201 203ms
+  - 新加坡 VMESS 149.88.23.202 203ms
+  - 其他 HYSTERIA2 66.90.116.144 204ms
+  - 新加坡 SS 91.124.168.9 204ms
+  - 新加坡 SS 149.88.107.74 205ms
+  - 荷兰 SS 82.38.31.178 207ms
+  - 其他 VLESS 132.243.65.36 207ms
+  - 新加坡 VMESS 149.88.23.207 207ms
+  - 新加坡 SS 149.88.107.47 210ms
+  - 其他 HYSTERIA2 179.61.138.145 211ms
+  - 马来西亚 SS 152.233.3.33 211ms
+  - 荷兰 SS 82.38.31.46 214ms
+  - 荷兰 SS 82.38.31.181 214ms
+  - 荷兰 SS 82.38.31.216 214ms
+  - 荷兰 SS 82.38.31.202 214ms
+  - 荷兰 SS 82.38.31.189 214ms
+  - 荷兰 SS 82.38.31.214 214ms
+  - 荷兰 SS 82.38.31.200 214ms
+  - 其他 SS 82.38.31.176 214ms
+  - 其他 VMESS 47.250.135.244 214ms
+  - 荷兰 SS 82.38.31.207 215ms
+  - 荷兰 SS 82.38.31.184 215ms
+  - 荷兰 SS 82.38.31.194 215ms
+  - 荷兰 SS 82.38.31.217 215ms
+  - 荷兰 SS 82.38.31.190 215ms
+  - 荷兰 SS 82.38.31.193 215ms
+  - 荷兰 SS 82.38.31.203 216ms
+  - 荷兰 SS 82.38.31.213 216ms
+  - 荷兰 SS 82.38.31.186 216ms
+  - 荷兰 SS 82.38.31.49 216ms
+  - 荷兰 SS 82.38.31.191 216ms
+  - 荷兰 SS 82.38.31.210 216ms
+  - 荷兰 SS 82.38.31.35 217ms
+  - 荷兰 SS 82.38.31.48 217ms
+  - 荷兰 SS 82.38.31.179 217ms
+  - 荷兰 SS 82.38.31.199 217ms
+  - 荷兰 SS 82.38.31.185 217ms
+  - 荷兰 SS 82.38.31.156 217ms
+  - 荷兰 SS 82.38.31.192 218ms
+  - 荷兰 SS 82.38.31.195 218ms
+  - 荷兰 SS 82.38.31.215 218ms
+  - 荷兰 SS 82.38.31.39 218ms
+  - 荷兰 SS 82.38.31.212 219ms
+  - 荷兰 SS 82.38.31.206 219ms
+  - 荷兰 SS 82.38.31.47 219ms
+  - 荷兰 SS 82.38.31.187 221ms
+  - 荷兰 SS 82.38.31.201 222ms
+  - 荷兰 SS 82.38.31.180 222ms
+  - 荷兰 SS 82.38.31.208 222ms
+  - 荷兰 SS 82.38.31.162 223ms
+  - 荷兰 SS 82.38.31.198 226ms
+  - 荷兰 SS 82.38.31.211 229ms
+  - 其他 SS 45.133.192.254 231ms
+  - 荷兰 SS 82.38.31.182 231ms
+  - 荷兰 SS 82.38.31.183 237ms
+  - 越南 VLESS 150.95.109.109 241ms
+  - 荷兰 SS 82.38.31.205 241ms
+  - 泰国 VLESS aisplay.ais.co.th 256ms
+  - 其他 VMESS 156.245.232.239 257ms
+  - 新加坡 VLESS 172.64.150.17 261ms
+  - 俄罗斯 SS 31.77.143.194 263ms
+  - 加拿大 SS 51.222.12.127 275ms
+  - 阿联酋 VLESS uae.unixzone.us 275ms
+  - 阿联酋 VLESS 84.235.244.108 279ms
+  - 其他 VMESS 38.107.234.57 283ms
+  - 荷兰 SS 82.38.31.204 286ms
+  - 南非 SS 102.37.156.224 295ms
+  - 阿联酋 VLESS 95.174.68.188 297ms
+  - 日本 SS 8.216.15.30 322ms
+  - 加拿大 VLESS 130.12.242.106 327ms
+  - 日本 SS 8.209.249.190 329ms
+  - 日本 SS 8.209.221.90 335ms
+  - 越南 SS 123.31.38.177 336ms
+  - 日本 SS 8.216.16.102 345ms
+  - 新加坡 VLESS www.hltv.org 345ms
+  - 日本 SS 47.74.18.249 348ms
+  - 俄罗斯 VLESS austria3.tofreedom.ru 360ms
+  - 其他 HYSTERIA2 31.56.184.37 375ms
+  - 其他 HYSTERIA2 31.56.184.37 394ms
+  - 日本 SS 8.216.14.94 549ms
+  - 美国 VMESS hs.tkgcloud.cn 588ms
+  - 日本 SS 47.74.17.125 942ms
+  - 日本 SS 8.209.245.25 944ms
+  - 美国 VMESS hs.tkgcloud.cn 1021ms
+  - 日本 VLESS 172.67.156.147 1264ms
+  - 日本 SS 8.216.6.223 1801ms
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🚀 自动选择
+  - DIRECT
+dns:
+  enable: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - '*.lan'
+  - +.local
+  - dns.alidns.com
+  - '*.googlevideo.com'
+  default-nameserver:
+  - '223.5.5.5'
+  - '119.29.29.29'
+  nameserver:
+  - https://doh.pub/dns-query
+  - https://dns.alidns.com/dns-query
+  fallback:
+  - https://dns.google/dns-query
+  - tls://8.8.8.8:853
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+  geodata-mode: false
+  unified-delay: true
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,🐟 漏网之鱼
